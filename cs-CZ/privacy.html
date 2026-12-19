@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find In Files – Zásady ochrany osobních údajů</title>
+<meta name="description" content="Hledej slova uvnitř PDF, Wordu, Excelu, e-knih i titulků – v mobilu i na NASu.">
+<link rel="icon" href="../img/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head><body class="doc">
+<header><a class="brand" href="index.html"><img class="logo" src="../img/icon.png" alt="" width="40" height="40"><span>FIND IN <b>FILES</b></span></a>
+<a class="lang" href="../en-US/" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></header>
+<main><article><a class="back" href="index.html">← Zpět na hlavní stránku</a><h1>Zásady ochrany osobních údajů</h1><p class="muted">Poslední aktualizace: 19. prosince 2026</p>
+<p>Find In Files je aplikace pro hledání v souborech. Vývojář od aplikace nedostává žádná data – žádné tvé soubory, texty, hledané výrazy ani přístupové údaje. Aplikace nemá účty, reklamy, analytiku ani sledování.</p>
+<h2>Soubory v zařízení</h2>
+<ul>
+<li>Aplikace čte jen složky, které sám vybereš. Aby mohla prohledávat celé úložiště, může požádat o oprávnění „Přístup ke všem souborům“. Soubory pouze čte, nemění je a nikam je neodesílá.</li>
+<li>Vyhledávací index (text z tvých souborů) je uložen pouze v soukromém úložišti aplikace v tvém zařízení. Odinstalováním aplikace se smaže.</li>
+</ul>
+<h2>Síťové úložiště (volitelné)</h2>
+<ul>
+<li>Oprávnění k internetu slouží k připojení k síťovému úložišti, které sám přidáš (tvůj NAS nebo server přes Sambu, WebDAV nebo SFTP). Spojení vede přímo z telefonu na tvé úložiště, ne přes žádný server vývojáře.</li>
+<li>Z úložiště aplikace čte seznam souborů (názvy, velikosti, data) a soubor otevře, jen když o to požádáš.</li>
+<li>Adresa, uživatelské jméno a heslo k úložišti jsou uloženy jen v tvém zařízení, heslo je zašifrované pomocí Android Keystore. Odebráním úložiště se smažou.</li>
+</ul>
+<h2>Rozpoznávání textu (OCR)</h2>
+<ul>
+<li>OCR je ve výchozím stavu vypnuté. Pokud ho zapneš, používá knihovnu Google ML Kit, která rozpoznává text přímo v zařízení – obrázky ani jejich text se nikam neodesílají.</li>
+<li>Knihovna ML Kit může společnosti Google posílat anonymní technické údaje (např. model a verzi systému zařízení, verzi aplikace a výkon rozpoznávání) pro diagnostiku. Podrobnosti: <a href="https://developers.google.com/ml-kit/android-data-disclosure">Google ML Kit – data disclosure</a>.</li>
+</ul>
+<h2>Nákupy</h2>
+<p>Pokud aplikace nabídne placenou verzi, platba probíhá přes Google Play. Vývojář nevidí údaje o tvé platební kartě.</p>
+<h2>Kontakt</h2>
+<p>Aleš Brunner, <a href="mailto:findinfiles.app@gmail.com">findinfiles.app@gmail.com</a></p>
+</article></main>
+<footer><div><a href="privacy.html">Zásady ochrany soukromí</a> · <a href="licenses.html">Licence</a></div>
+<div><a href="mailto:findinfiles.app@gmail.com">findinfiles.app@gmail.com</a></div><div>© 2026 Aleš Brunner</div></footer>
+</body></html>

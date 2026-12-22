@@ -17,14 +17,15 @@
 <h2>Network storage (optional)</h2>
 <ul>
 <li>The internet permission is used to connect to network storage you add yourself (your NAS or server over Samba, WebDAV or SFTP). The connection goes directly from your phone to your storage, not through any developer server.</li>
-<li>From network storage the app reads the list of files (names, sizes, dates) and opens a file only when you ask for it.</li>
+<li>From network storage the app reads the list of files (names, sizes, dates) and opens a file only when you ask for it. If you turn on “Search inside files” for a storage, files with text are also downloaded during indexing; only the extracted text is kept in the index on your device.</li>
 <li>The address, user name and password of your storage are stored only on your device; the password is encrypted using the Android Keystore. Removing the storage deletes them.</li>
 </ul>
 <h2>Cloud storage (optional)</h2>
 <ul>
-<li>You can connect your own Dropbox or OneDrive account. You sign in on the provider's own page in your web browser; the app never sees your password.</li>
+<li>You can connect your own Dropbox, OneDrive or MEGA account. For Dropbox and OneDrive you sign in on the provider's own page in your web browser; the app never sees your password.</li>
 <li>The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox or Microsoft account settings.</li>
-<li>The app communicates directly with Dropbox or Microsoft (Microsoft Graph), not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file only when you open it.</li>
+<li>The app communicates directly with Dropbox, Microsoft (Microsoft Graph) or MEGA, not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”.</li>
+<li>MEGA: you enter your MEGA e-mail and password in the app. The password is used only to sign in directly with MEGA and is not stored; the app keeps only the session and the account key needed to decrypt your files, encrypted using the Android Keystore. Files are decrypted only on your phone.</li>
 <li>Other clouds (for example pCloud, Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above.</li>
 <li>Use of these services is also governed by the provider's own privacy policy.</li>
 </ul>

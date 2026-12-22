@@ -17,14 +17,15 @@
 <h2>Síťové úložiště (volitelné)</h2>
 <ul>
 <li>Oprávnění k internetu slouží k připojení k síťovému úložišti, které sám přidáš (tvůj NAS nebo server přes Sambu, WebDAV nebo SFTP). Spojení vede přímo z telefonu na tvé úložiště, ne přes žádný server vývojáře.</li>
-<li>Z úložiště aplikace čte seznam souborů (názvy, velikosti, data) a soubor otevře, jen když o to požádáš.</li>
+<li>Z úložiště aplikace čte seznam souborů (názvy, velikosti, data) a soubor otevře, jen když o to požádáš. Pokud u úložiště zapneš „Hledat i v obsahu souborů“, stahují se při indexaci i soubory s textem; v indexu v zařízení zůstane jen vytažený text.</li>
 <li>Adresa, uživatelské jméno a heslo k úložišti jsou uloženy jen v tvém zařízení, heslo je zašifrované pomocí Android Keystore. Odebráním úložiště se smažou.</li>
 </ul>
 <h2>Cloudová úložiště (volitelné)</h2>
 <ul>
-<li>Můžeš připojit svůj účet Dropbox nebo OneDrive. Přihlašuješ se na stránce daného poskytovatele ve webovém prohlížeči, aplikace tvé heslo nikdy nevidí.</li>
+<li>Můžeš připojit svůj účet Dropbox, OneDrive nebo MEGA. U Dropboxu a OneDrivu se přihlašuješ na stránce daného poskytovatele ve webovém prohlížeči, aplikace tvé heslo nikdy nevidí.</li>
 <li>Aplikace žádá jen o přístup ke čtení. Po přihlášení jí poskytovatel vydá přístupový klíč (token), který je uložen jen v tvém zařízení, zašifrovaný pomocí Android Keystore. Odebráním úložiště v aplikaci se smaže; přístup můžeš kdykoli zrušit i v nastavení svého účtu Dropbox nebo Microsoft.</li>
-<li>Aplikace komunikuje přímo s Dropboxem nebo Microsoftem (Microsoft Graph), ne přes žádný server vývojáře. Čte seznam souborů (názvy, velikosti, data) kvůli hledání podle názvu a soubor stáhne, jen když ho otevřeš.</li>
+<li>Aplikace komunikuje přímo s Dropboxem, Microsoftem (Microsoft Graph) nebo MEGA, ne přes žádný server vývojáře. Čte seznam souborů (názvy, velikosti, data) kvůli hledání podle názvu a soubor stáhne, když ho otevřeš, nebo při indexaci, pokud zapneš „Hledat i v obsahu souborů“.</li>
+<li>MEGA: e-mail a heslo k účtu MEGA zadáváš přímo v aplikaci. Heslo slouží jen k přihlášení přímo u MEGA a neukládá se; aplikace si pamatuje jen relaci a klíč účtu potřebný k dešifrování tvých souborů, zašifrované pomocí Android Keystore. Soubory se dešifrují až v telefonu.</li>
 <li>Další cloudy (např. pCloud, Yandex Disk nebo Koofr) se připojují přes WebDAV a platí pro ně totéž co pro síťové úložiště výše.</li>
 <li>Pro používání těchto služeb platí také zásady ochrany soukromí jejich poskytovatele.</li>
 </ul>

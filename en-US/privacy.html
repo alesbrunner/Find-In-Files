@@ -7,7 +7,7 @@
 </head><body class="doc">
 <header><a class="brand" href="index.html"><img class="logo" src="../img/icon.png" alt="" width="40" height="40"><span>FIND IN <b>FILES</b></span></a>
 <a class="lang" href="../cs-CZ/" onclick="try{localStorage.setItem('lang','cs')}catch(e){}">Čeština</a></header>
-<main><article><a class="back" href="index.html">← Back to the main page</a><h1>Privacy Policy</h1><p class="muted">Last updated: 19 December 2026</p>
+<main><article><a class="back" href="index.html">← Back to the main page</a><h1>Privacy Policy</h1><p class="muted">Last updated: 22 December 2026</p>
 <p>Find In Files is a file search app. The developer receives no data from the app – none of your files, texts, search terms or credentials. The app has no accounts, no ads, no analytics and no tracking.</p>
 <h2>Files on your device</h2>
 <ul>
@@ -20,15 +20,23 @@
 <li>From network storage the app reads the list of files (names, sizes, dates) and opens a file only when you ask for it.</li>
 <li>The address, user name and password of your storage are stored only on your device; the password is encrypted using the Android Keystore. Removing the storage deletes them.</li>
 </ul>
+<h2>Cloud storage (optional)</h2>
+<ul>
+<li>You can connect your own Dropbox or OneDrive account. You sign in on the provider's own page in your web browser; the app never sees your password.</li>
+<li>The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox or Microsoft account settings.</li>
+<li>The app communicates directly with Dropbox or Microsoft (Microsoft Graph), not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file only when you open it.</li>
+<li>Other clouds (for example pCloud, Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above.</li>
+<li>Use of these services is also governed by the provider's own privacy policy.</li>
+</ul>
 <h2>Text recognition (OCR)</h2>
 <ul>
 <li>OCR is off by default. If you turn it on, it uses the Google ML Kit library, which recognises text on your device. Neither images, their text nor any technical data are sent anywhere – the diagnostics reporting of this library is disabled in the app.</li>
 </ul>
 <h2>Purchases</h2>
-<p>If the app offers a paid version, payment is handled by Google Play. The developer never sees your payment card details.</p>
+<p>Find In Files Pro is a one-time purchase handled by Google Play. The developer never sees your payment card details; the app only checks with Google Play whether Pro has been bought.</p>
 <h2>Contact</h2>
 <p>Aleš Brunner, <a href="mailto:findinfiles.app@gmail.com">findinfiles.app@gmail.com</a></p>
 </article></main>
-<footer><div><a href="privacy.html">Privacy policy</a> · <a href="licenses.html">Licenses</a></div>
+<footer><div><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="licenses.html">Licenses</a></div>
 <div><a href="mailto:findinfiles.app@gmail.com">findinfiles.app@gmail.com</a></div><div>© 2026 Aleš Brunner</div></footer>
 </body></html>

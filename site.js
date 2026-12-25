@@ -50,3 +50,7 @@
     };
   });
 })();
+
+/* Přepnutí jazyka: nová stránka se otevře na stejném místě, kde byla ta předchozí. */
+function swLang(a){try{var k=document.querySelectorAll('main > *'),y=scrollY,i=0;for(var j=0;j<k.length;j++){if(k[j].offsetTop<=y+80)i=j;}var e=k[i];sessionStorage.swScroll=JSON.stringify({p:location.pathname.split('/').pop(),i:i,f:e?(y-e.offsetTop)/Math.max(1,e.offsetHeight):0,top:y<5});}catch(x){}}
+(function(){try{var s=JSON.parse(sessionStorage.swScroll||'null');if(!s||s.p!==location.pathname.split('/').pop())return;delete sessionStorage.swScroll;if(s.top)return;history.scrollRestoration='manual';var go=function(){var e=document.querySelectorAll('main > *')[s.i];if(e)scrollTo(0,e.offsetTop+s.f*e.offsetHeight);};go();addEventListener('load',go);setTimeout(go,300);}catch(x){}})();

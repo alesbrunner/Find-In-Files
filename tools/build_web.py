@@ -278,7 +278,7 @@ GLOBE = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-widt
 CHEV = '<svg class="chev" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.5l3 3 3-3"/></svg>'
 def switcher(cur, page, ls):
     item = lambda c: (f'<a class="{"on" if c == cur else ""}" href="../{c}/{page}" lang="{c}" '
-                      f'onclick="try{{localStorage.lang=\'{c}\'}}catch(e){{}}swLang(this)"><b>{NAMES[c][0]}</b>{NAMES[c][1]}</a>')
+                      f'onclick="swLang(this)"><b>{NAMES[c][0]}</b>{NAMES[c][1]}</a>')
     items = ''.join(item(c) for c in sorted(ls, key=lambda c: NAMES[c][0]))
     return (f'<div class="lngs"><button class="lcap" type="button" aria-haspopup="true" aria-label="{NAMES[cur][1]}" '
             f'onclick="this.parentNode.classList.toggle(\'open\');event.stopPropagation()">{GLOBE}<span>{NAMES[cur][0]}</span>{CHEV}</button>'
@@ -320,10 +320,10 @@ def build(out):
           'for(var i=0;i<L.length;i++)if(L[i].toLowerCase()===c.toLowerCase())return L[i];var b=c.toLowerCase().split("-")[0];'
           'if(b==="no"||b==="nn")b="nb";if(b==="in")b="id";if(b==="fil")b="tl";'
           'for(var j=0;j<L.length;j++)if(L[j].split("-")[0]===b)return L[j];return null}'
-          'try{var s=f(localStorage.getItem("lang"));if(s)l=s;else{var a=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];'
-          'for(var i=0;i<a.length;i++){var c=f(a[i]);if(c){l=c;break}}}}catch(e){}location.replace(l+"/")})();')
+          'try{var a=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];'
+          'for(var i=0;i<a.length;i++){var c=f(a[i]);if(c){l=c;break}}}catch(e){}location.replace(l+"/")})();')
     s = re.sub(r'<script>\s*\(function\(\)\{.*?\}\)\(\);\s*</script>', '<script>\n' + js + '\n</script>', s, count=1, flags=re.S)
-    links = ''.join(f'<a href="{c}/" onclick="try{{localStorage.setItem(\'lang\',\'{c}\')}}catch(e){{}}">{NAMES[c][1]}</a>' for c in sorted(ls, key=lambda c: NAMES[c][1]))
+    links = ''.join(f'<a href="{c}/">{NAMES[c][1]}</a>' for c in sorted(ls, key=lambda c: NAMES[c][1]))
     s = re.sub(r'<div class="b">.*?</div>', '<div class="b">' + links + '</div>', s, count=1, flags=re.S)
     open(idx, 'w', encoding='utf-8').write(s)
     print('jazyky webu:', ' '.join(ls)); print('  '.join(report))

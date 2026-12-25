@@ -1,0 +1,29 @@
+# Texty, které se nepřekládají (názvy, e-mail, rok…). Jeden na řádek, přesně jak jsou na stránce.
+Find In Files
+Find In Files · Android
+Find In Files Free / Pro
+FIND IN FILES
+findinfiles.app@gmail.com
+© 2026 Aleš Brunner
+Free
+Pro
+Anax Keyboard
+Hammaster
+AndroidX, Material Components
+Kotlin, kotlinx.coroutines
+PdfBox-Android
+Google ML Kit Text Recognition
+SMBJ
+OkHttp
+JSch (mwiede)
+Bouncy Castle
+Apache License 2.0
+AndroidX, Material Components – Apache License 2.0
+Kotlin, kotlinx.coroutines – Apache License 2.0
+PdfBox-Android – Apache License 2.0
+Google ML Kit Text Recognition – ML Kit Terms of Service
+SMBJ – Apache License 2.0
+OkHttp – Apache License 2.0
+JSch (mwiede) – BSD-style License
+Bouncy Castle – MIT License
+Aleš Brunner, findinfiles.app@gmail.com

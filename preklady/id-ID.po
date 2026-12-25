@@ -1,0 +1,553 @@
+# Překlad webu Find In Files – Bahasa Indonesia.  Translation of the Find In Files website – Bahasa Indonesia.
+#
+# msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
+# msgid = English original (a whole paragraph / heading / button), msgstr = translation.
+#  • Značky jako <strong>, <em>, <br>, <a href="…">…</a>, <span …> musí v překladu zůstat (text uvnitř se překládá).
+#    Keep HTML tags such as <strong>, <br>, <a href="…">…</a>; translate the text inside them.
+#  • „#, fuzzy“ = nejisté, web to nepoužije (ukáže angličtinu), dokud řádek „#, fuzzy“ nesmažeš.
+#  • Upravovat jde v programu Poedit (zdarma) nebo v textovém editoru. Po nahrání do preklady/ se web sestaví sám.
+msgid ""
+msgstr ""
+"Language: id-ID\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: index (atribut / attribute) privacy (atribut / attribute) terms (atribut / attribute) licenses (atribut / attribute) apps (atribut / attribute)
+msgid ""
+"Find In Files – search inside PDF, Word, Excel, e-books and subtitles on your phone, NAS and cloud."
+msgstr ""
+"Find In Files – cari di dalam PDF, Word, Excel, e-book, dan subtitle di ponsel, NAS, dan cloud."
+
+#: index (atribut / attribute) privacy (atribut / attribute) terms (atribut / attribute) licenses (atribut / attribute) apps (atribut / attribute)
+msgid "Light / dark mode"
+msgstr "Mode terang / gelap"
+
+#: index privacy terms licenses apps
+msgid "Home"
+msgstr "Beranda"
+
+#: index privacy terms licenses apps
+msgid "Privacy"
+msgstr "Privasi"
+
+#: index privacy terms licenses apps
+msgid "Terms"
+msgstr "Ketentuan"
+
+#: index privacy terms licenses apps
+msgid "Licenses"
+msgstr "Lisensi"
+
+#: index privacy terms licenses apps
+msgid "More apps"
+msgstr "Aplikasi lain"
+
+#: index
+msgid "Find a word<br><em>inside your files.</em>"
+msgstr "Temukan kata<br><em>di dalam file Anda.</em>"
+
+#: index
+msgid "Instantly and offline.<br>On your phone, NAS and in the cloud."
+msgstr "Seketika dan offline.<br>Di ponsel, NAS, dan cloud."
+
+#: index
+msgid ""
+"<strong class=\"story\">Like Everything or DocSearch on a computer – now in your pocket.</strong> Find In Files reads the folders you choose once, keeps their text in an index on your phone and then finds any word or phrase in an instant."
+msgstr ""
+"<strong class=\"story\">Seperti Everything atau DocSearch di komputer – kini di saku Anda.</strong> Find In Files membaca folder pilihan Anda sekali, menyimpan teksnya dalam indeks di ponsel, lalu menemukan kata atau frasa apa pun dalam sekejap."
+
+#: index
+msgid "No more opening ten PDFs to find the one with the invoice number."
+msgstr ""
+"Tak perlu lagi membuka sepuluh PDF untuk menemukan yang berisi nomor faktur."
+
+#: index
+msgid "Open Google Play"
+msgstr "Buka Google Play"
+
+#: index
+msgid "Watch the video"
+msgstr "Tonton video"
+
+#: index (atribut / attribute)
+msgid "Play video"
+msgstr "Putar video"
+
+#: index
+msgid "Features"
+msgstr "Fitur"
+
+#: index
+msgid "Search inside files"
+msgstr "Pencarian di dalam isi"
+
+#: index
+msgid "Words in PDF, Word, Excel and more, found in a flash."
+msgstr "Kata di PDF, Word, Excel, dan lainnya, ditemukan dalam sekejap."
+
+#: index
+msgid "Preview"
+msgstr "Pratinjau"
+
+#: index
+msgid "Matches highlighted, Previous and Next at your thumb."
+msgstr "Kecocokan disorot, Sebelumnya dan Berikutnya di ujung jari."
+
+#: index
+msgid "Smart search"
+msgstr "Pencarian cerdas"
+
+#: index
+msgid "Exact phrase, OR, exclusions and word forms."
+msgstr "Frasa persis, ATAU, pengecualian, dan bentuk kata."
+
+#: index
+msgid "Movies, music, photos"
+msgstr "Film, musik, foto"
+
+#: index
+msgid "By name, artist, album or description."
+msgstr "Berdasarkan nama, artis, album, atau deskripsi."
+
+#: index
+msgid "Text from photos"
+msgstr "Teks dari foto"
+
+#: index
+msgid "Reads photos and scans – offline."
+msgstr "Membaca foto dan pindaian – offline."
+
+#: index
+msgid "Many formats"
+msgstr "Banyak format"
+
+#: index
+msgid "Documents, spreadsheets, e-books, subtitles, ZIP."
+msgstr "Dokumen, spreadsheet, e-book, subtitle, ZIP."
+
+#: index
+msgid "Your folders"
+msgstr "Folder Anda"
+
+#: index
+msgid "Phone storage and card – only where you choose."
+msgstr "Memori ponsel dan kartu – hanya di tempat yang Anda mau."
+
+#: index
+msgid "NAS and cloud"
+msgstr "NAS dan cloud"
+
+#: index
+msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+
+#: index
+msgid "The index stays on your phone."
+msgstr "Indeks tetap di ponsel Anda."
+
+#: index
+msgid "Free / Pro"
+msgstr "Free / Pro"
+
+#: index
+msgid "Free on your phone, Pro as a one-time purchase."
+msgstr "Gratis di ponsel, Pro sebagai pembelian sekali."
+
+#: index
+msgid "One word, every file."
+msgstr "Satu kata, semua file."
+
+#: index
+msgid ""
+"Type a word and Find In Files shows every file that contains it, with the matching line and the number of matches. Case and accents don’t matter, and results appear as you type – even across thousands of files. Sort by matches, name, date or size, and narrow the list by file type with one tap."
+msgstr ""
+"Ketik sebuah kata, dan Find In Files menampilkan setiap file yang memuatnya, lengkap dengan baris yang cocok dan jumlah kecocokan. Huruf besar-kecil dan aksen tidak berpengaruh, dan hasilnya muncul saat Anda mengetik – bahkan di antara ribuan file. Urutkan berdasarkan kecocokan, nama, tanggal, atau ukuran, dan persempit daftar menurut jenis file dengan sekali ketuk."
+
+#: index
+msgid "Straight to the right line."
+msgstr "Langsung ke baris yang tepat."
+
+#: index
+msgid ""
+"Tap a result to open it in the built-in preview with every match highlighted. Previous and Next in the bottom bar take you from match to match, and you can change the search right in the preview. Need the text elsewhere? Select the lines around a match and copy or share them. The app icon opens the file in its usual app."
+msgstr ""
+"Ketuk hasil untuk membukanya di pratinjau bawaan dengan semua kecocokan disorot. Sebelumnya dan Berikutnya di bilah bawah membawa Anda dari satu kecocokan ke kecocokan lain, dan Anda dapat mengubah pencarian langsung di pratinjau. Perlu teksnya di tempat lain? Pilih baris di sekitar kecocokan, lalu salin atau bagikan. Ikon aplikasi membuka file di aplikasi biasanya."
+
+#: index
+msgid "Say exactly what you mean."
+msgstr "Katakan persis yang Anda maksud."
+
+#: index
+msgid ""
+"Put a phrase in “quotes” to find it word for word, write <strong>invoice | budget</strong> for either word and <strong>-word</strong> to leave files out. Search from the start of a word or anywhere inside it, and turn on word forms so that one search also finds other forms of the word in your language. You can also share text from any app to Find In Files to search for it."
+msgstr ""
+"Beri “tanda kutip” pada frasa untuk menemukannya kata demi kata, tulis <strong>faktur | anggaran</strong> untuk salah satu dari dua kata, dan <strong>-kata</strong> untuk mengecualikan file. Cari dari awal kata atau di mana saja di dalamnya, dan aktifkan bentuk kata agar satu pencarian juga menemukan bentuk lain kata itu dalam bahasa Anda. Anda juga dapat membagikan teks dari aplikasi apa pun ke Find In Files untuk mencarinya."
+
+#: index
+msgid "Movies, music and photos"
+msgstr "Film, musik, dan foto"
+
+#: index
+msgid "Even files with no text inside."
+msgstr "Bahkan file tanpa teks sama sekali."
+
+#: index
+msgid ""
+"Films, songs and pictures are found by name – music and video also by artist and album, photos by their description. The Files only mode searches just file and folder names, so that one song or film turns up in seconds."
+msgstr ""
+"Film, lagu, dan gambar ditemukan berdasarkan nama – musik dan video juga berdasarkan artis dan album, foto berdasarkan deskripsinya. Mode Hanya file mencari di nama file dan folder saja, sehingga lagu atau film itu muncul dalam hitungan detik."
+
+#: index
+msgid "Receipts and scans become searchable."
+msgstr "Struk dan pindaian jadi bisa dicari."
+
+#: index
+msgid ""
+"Turn on OCR and Find In Files reads the text in photos and scanned PDFs – receipts, tickets, notes on a whiteboard. Recognition runs on your phone with no internet, and the text goes into the index like any other."
+msgstr ""
+"Aktifkan OCR, dan Find In Files membaca teks pada foto dan PDF hasil pindaian – struk, tiket, catatan di papan tulis. Pengenalan berlangsung di ponsel tanpa internet, dan teksnya masuk ke indeks seperti teks lainnya."
+
+#: index
+msgid "Almost anything with text in it."
+msgstr "Hampir semua yang berisi teks."
+
+#: index
+msgid ""
+"Documents (PDF, DOCX, DOC, ODT, RTF, TXT), spreadsheets and presentations (XLSX, XLS, PPTX, PPT, ODS, ODP, CSV), e-books (EPUB, FB2), subtitles (SRT, VTT, ASS, SUB), web pages and ZIP archives. You choose which formats to search inside – everything else can still be found by name."
+msgstr ""
+"Dokumen (PDF, DOCX, DOC, ODT, RTF, TXT), spreadsheet dan presentasi (XLSX, XLS, PPTX, PPT, ODS, ODP, CSV), e-book (EPUB, FB2), subtitle (SRT, VTT, ASS, SUB), halaman web, dan arsip ZIP. Anda memilih format mana yang dicari isinya – selebihnya tetap bisa ditemukan berdasarkan nama."
+
+#: index
+msgid "You decide where it looks."
+msgstr "Anda yang menentukan tempat pencarian."
+
+#: index
+msgid ""
+"Pick the folders on your phone or memory card, or the whole storage, and leave out subfolders you don’t need. The index updates in the background with new files first, and files you edit are read again when you come back."
+msgstr ""
+"Pilih folder di ponsel atau kartu memori, atau seluruh penyimpanan, dan kecualikan subfolder yang tidak diperlukan. Indeks diperbarui di latar belakang, file baru lebih dulu, dan file yang Anda edit dibaca ulang saat Anda kembali."
+
+#: index
+msgid "Your home server in your pocket."
+msgstr "Server rumah Anda di dalam saku."
+
+#: index
+msgid ""
+"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox or OneDrive, or pCloud, Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
+msgstr ""
+"Tambahkan NAS atau server Anda melalui Samba, WebDAV, SFTP, atau Nextcloud, hubungkan Dropbox atau OneDrive, atau pCloud, Koofr, dan cloud lain melalui WebDAV. Cari berdasarkan nama file atau aktifkan pencarian di dalam file – teks diunduh sekali saat pengindeksan (secara default hanya lewat Wi-Fi). Di rumah aplikasi memakai Samba yang cepat, di luar rumah otomatis WebDAV."
+
+#: index
+msgid "Your files stay yours."
+msgstr "File Anda tetap milik Anda."
+
+#: index
+msgid ""
+"<strong class=\"story\">The index stays on your phone.</strong> No FiF account, no ads, no tracking. The app connects only to storage you add yourself, passwords are stored encrypted and cloud access is read-only."
+msgstr ""
+"<strong class=\"story\">Indeks tetap di ponsel Anda.</strong> Tanpa akun FiF, tanpa iklan, tanpa pelacakan. Aplikasi hanya terhubung ke penyimpanan yang Anda tambahkan sendiri, kata sandi disimpan terenkripsi, dan akses cloud hanya-baca."
+
+#: index
+msgid "Privacy policy →"
+msgstr "Kebijakan privasi →"
+
+#: index
+msgid "Start free, unlock everything once."
+msgstr "Mulai gratis, buka semuanya sekali saja."
+
+#: index
+msgid ""
+"Find In Files is free to use on your phone. Pro is a one-time payment via Google Play, no subscription. Pro works on all your phones with the same Google account."
+msgstr ""
+"Find In Files gratis di ponsel Anda. Pro adalah pembayaran sekali lewat Google Play, tanpa langganan. Pro berfungsi di semua ponsel Anda dengan akun Google yang sama."
+
+#: index
+msgid "Free forever"
+msgstr "Gratis selamanya"
+
+#: index
+msgid "Search on your phone (internal storage and card)"
+msgstr "Pencarian di ponsel (penyimpanan internal dan kartu)"
+
+#: index
+msgid "Text search in PDF, TXT, Word, Excel, PowerPoint"
+msgstr "Pencarian teks di PDF, TXT, Word, Excel, PowerPoint"
+
+#: index
+msgid "Other files by name (movies, music, photos…)"
+msgstr "File lain menurut nama (film, musik, foto…)"
+
+#: index
+msgid "All search results"
+msgstr "Semua hasil pencarian"
+
+#: index
+msgid "5 opens a day in the Find In Files preview"
+msgstr "5 kali buka per hari di pratinjau Find In Files"
+
+#: index
+msgid "1 open a day in another app"
+msgstr "1 kali buka per hari di aplikasi lain"
+
+#: index
+msgid "Everything in Free, plus"
+msgstr "Semua yang ada di Free, ditambah"
+
+#: index
+msgid "Unlimited preview and opening in other apps"
+msgstr "Pratinjau dan buka di aplikasi lain tanpa batas"
+
+#: index
+msgid "Text search in all formats (e-books, subtitles, ODT, RTF, HTML, ZIP…)"
+msgstr ""
+"Pencarian teks di semua format (e-book, subtitle, ODT, RTF, HTML, ZIP…)"
+
+#: index
+msgid "Filtering results by file type"
+msgstr "Filter hasil menurut jenis file"
+
+#: index
+msgid ""
+"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, more clouds over WebDAV, including search inside files"
+msgstr ""
+"Penyimpanan jaringan dan cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, cloud lain lewat WebDAV, termasuk pencarian di dalam file"
+
+#: index
+msgid "Reading text from photos and scans (OCR)"
+msgstr "Membaca teks dari foto dan pindaian (OCR)"
+
+#: index
+msgid ""
+"<span class=\"o1\">Stop looking for files.</span>Start finding what’s inside them."
+msgstr ""
+"<span class=\"o1\">Berhenti mencari file.</span>Mulailah menemukan isinya."
+
+#: privacy
+msgid "Find In Files – Privacy Policy"
+msgstr "Find In Files – Kebijakan privasi"
+
+#: privacy
+msgid "Privacy Policy"
+msgstr "Kebijakan privasi"
+
+#: privacy terms
+msgid "Last updated: 24 December 2026"
+msgstr "Terakhir diperbarui: 24 Desember 2026"
+
+#: privacy
+msgid ""
+"Find In Files is a file search app. The developer receives no data from the app – none of your files, texts, search terms or credentials. The app has no accounts, no ads, no analytics and no tracking."
+msgstr ""
+"Find In Files adalah aplikasi pencarian file. Pengembang tidak menerima data apa pun dari aplikasi – tidak ada file, teks, kata pencarian, atau kredensial Anda. Aplikasi ini tidak memiliki akun, iklan, analitik, maupun pelacakan."
+
+#: privacy
+msgid "Files on your device"
+msgstr "File di perangkat Anda"
+
+#: privacy
+msgid ""
+"The app reads only the folders you choose. To search the whole storage it may ask for the “All files access” permission. Files are only read, never changed or sent anywhere."
+msgstr ""
+"Aplikasi hanya membaca folder yang Anda pilih. Untuk mencari di seluruh penyimpanan, aplikasi dapat meminta izin “Akses ke semua file”. File hanya dibaca, tidak pernah diubah atau dikirim ke mana pun."
+
+#: privacy
+msgid ""
+"The search index (text from your files) is stored only in the app's private storage on your device. Uninstalling the app deletes it."
+msgstr ""
+"Indeks pencarian (teks dari file Anda) hanya disimpan di penyimpanan pribadi aplikasi di perangkat Anda. Menghapus aplikasi akan menghapusnya."
+
+#: privacy
+msgid "Network storage (optional)"
+msgstr "Penyimpanan jaringan (opsional)"
+
+#: privacy
+msgid ""
+"The internet permission is used to connect to network storage you add yourself (your NAS or server over Samba, WebDAV or SFTP). The connection goes directly from your phone to your storage, not through any developer server."
+msgstr ""
+"Izin internet digunakan untuk terhubung ke penyimpanan jaringan yang Anda tambahkan sendiri (NAS atau server Anda melalui Samba, WebDAV, atau SFTP). Koneksi berjalan langsung dari ponsel ke penyimpanan Anda, tidak melalui server pengembang mana pun."
+
+#: privacy
+msgid ""
+"From network storage the app reads the list of files (names, sizes, dates) and opens a file only when you ask for it. If you turn on “Search inside files” for a storage, files with text are also downloaded during indexing; only the extracted text is kept in the index on your device."
+msgstr ""
+"Dari penyimpanan jaringan, aplikasi membaca daftar file (nama, ukuran, tanggal) dan membuka file hanya jika Anda memintanya. Jika Anda mengaktifkan “Cari di dalam file” untuk suatu penyimpanan, file berisi teks juga diunduh saat pengindeksan; hanya teks yang diekstrak yang disimpan dalam indeks di perangkat Anda."
+
+#: privacy
+msgid ""
+"The address, user name and password of your storage are stored only on your device; the password is encrypted using the Android Keystore. Removing the storage deletes them."
+msgstr ""
+"Alamat, nama pengguna, dan kata sandi penyimpanan Anda hanya disimpan di perangkat Anda; kata sandi dienkripsi dengan Android Keystore. Menghapus penyimpanan akan menghapusnya."
+
+#: privacy
+msgid "Cloud storage (optional)"
+msgstr "Penyimpanan cloud (opsional)"
+
+#: privacy
+msgid ""
+"You can connect your own Dropbox or OneDrive account. You sign in on the provider's own page in your web browser; the app never sees your password."
+msgstr ""
+"Anda dapat menghubungkan akun Dropbox atau OneDrive Anda sendiri. Anda masuk di halaman penyedia di browser; aplikasi tidak pernah melihat kata sandi Anda."
+
+#: privacy
+msgid ""
+"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox or Microsoft account settings."
+msgstr ""
+"Aplikasi hanya meminta akses baca. Setelah Anda masuk, penyedia memberi aplikasi kunci akses (token), yang hanya disimpan di perangkat Anda dan dienkripsi dengan Android Keystore. Menghapus penyimpanan di aplikasi akan menghapusnya; Anda juga dapat mencabut akses kapan saja di pengaturan akun Dropbox atau Microsoft Anda."
+
+#: privacy
+msgid ""
+"The app communicates directly with Dropbox or Microsoft (Microsoft Graph), not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
+msgstr ""
+"Aplikasi berkomunikasi langsung dengan Dropbox atau Microsoft (Microsoft Graph), tidak melalui server pengembang mana pun. Aplikasi membaca daftar file (nama, ukuran, tanggal) untuk mencari berdasarkan nama dan mengunduh file saat Anda membukanya, atau saat pengindeksan jika Anda mengaktifkan “Cari di dalam file”."
+
+#: privacy
+msgid ""
+"Other clouds (for example pCloud, Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
+msgstr ""
+"Cloud lain (misalnya pCloud, Yandex Disk, atau Koofr) terhubung melalui WebDAV dan diperlakukan seperti penyimpanan jaringan di atas."
+
+#: privacy
+msgid ""
+"Use of these services is also governed by the provider's own privacy policy."
+msgstr ""
+"Penggunaan layanan ini juga tunduk pada kebijakan privasi masing-masing penyedia."
+
+#: privacy
+msgid "Text recognition (OCR)"
+msgstr "Pengenalan teks (OCR)"
+
+#: privacy
+msgid ""
+"OCR is off by default. If you turn it on, it uses the Google ML Kit library, which recognises text on your device. Neither images, their text nor any technical data are sent anywhere – the diagnostics reporting of this library is disabled in the app."
+msgstr ""
+"OCR nonaktif secara default. Jika Anda mengaktifkannya, OCR menggunakan pustaka Google ML Kit yang mengenali teks di perangkat Anda. Gambar, teksnya, maupun data teknis apa pun tidak dikirim ke mana pun – pelaporan diagnostik pustaka ini dinonaktifkan di aplikasi."
+
+#: privacy
+msgid "Purchases"
+msgstr "Pembelian"
+
+#: privacy
+msgid ""
+"Find In Files Pro is a one-time purchase handled by Google Play. The developer never sees your payment card details; the app only checks with Google Play whether Pro has been bought."
+msgstr ""
+"Find In Files Pro adalah pembelian sekali yang ditangani oleh Google Play. Pengembang tidak pernah melihat detail kartu pembayaran Anda; aplikasi hanya memeriksa ke Google Play apakah Pro sudah dibeli."
+
+#: privacy terms
+msgid "Contact"
+msgstr "Kontak"
+
+#: terms
+msgid "Find In Files – Terms of Use"
+msgstr "Find In Files – Ketentuan penggunaan"
+
+#: terms
+msgid "Terms of Use"
+msgstr "Ketentuan penggunaan"
+
+#: terms
+msgid ""
+"By installing or using Find In Files (“the app”) you agree to these terms."
+msgstr ""
+"Dengan memasang atau menggunakan Find In Files (“aplikasi”), Anda menyetujui ketentuan ini."
+
+#: terms
+msgid "The app"
+msgstr "Aplikasi"
+
+#: terms
+msgid ""
+"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, WebDAV clouds). It only reads your files and never changes or deletes them."
+msgstr ""
+"Aplikasi mencari file di perangkat Anda dan di penyimpanan yang Anda hubungkan sendiri (NAS, server, Dropbox, OneDrive, cloud WebDAV). Aplikasi hanya membaca file Anda dan tidak pernah mengubah atau menghapusnya."
+
+#: terms
+msgid ""
+"The basic (Free) version is free of charge. Find In Files Pro is a one-time purchase through Google Play; Google Play's terms and refund policy apply to the purchase."
+msgstr ""
+"Versi dasar (Free) gratis. Find In Files Pro adalah pembelian sekali melalui Google Play; ketentuan dan kebijakan pengembalian dana Google Play berlaku untuk pembelian."
+
+#: terms
+msgid "Your responsibility"
+msgstr "Tanggung jawab Anda"
+
+#: terms
+msgid ""
+"Connect only storage and accounts you are allowed to use, and keep your device secure."
+msgstr ""
+"Hubungkan hanya penyimpanan dan akun yang boleh Anda gunakan, dan jaga keamanan perangkat Anda."
+
+#: terms
+msgid ""
+"Use of Dropbox, OneDrive and other services is also governed by their own terms."
+msgstr ""
+"Penggunaan Dropbox, OneDrive, dan layanan lain juga tunduk pada ketentuan masing-masing."
+
+#: terms
+msgid "No warranty"
+msgstr "Tanpa jaminan"
+
+#: terms
+msgid ""
+"The app is provided “as is”, without any warranty. The developer is not liable for any damage or data loss arising from its use, to the extent permitted by law. Search results may be incomplete, for example when a file cannot be read."
+msgstr ""
+"Aplikasi disediakan “sebagaimana adanya”, tanpa jaminan apa pun. Sejauh diizinkan oleh hukum, pengembang tidak bertanggung jawab atas kerusakan atau kehilangan data akibat penggunaannya. Hasil pencarian bisa tidak lengkap, misalnya jika sebuah file tidak dapat dibaca."
+
+#: terms
+msgid ""
+"How the app handles data is described in the <a href=\"privacy.html\">privacy policy</a>."
+msgstr ""
+"Cara aplikasi menangani data dijelaskan dalam <a href=\"privacy.html\">kebijakan privasi</a>."
+
+#: terms
+msgid "Changes"
+msgstr "Perubahan"
+
+#: terms
+msgid ""
+"These terms may be updated with new versions of the app. The current version is always on this page."
+msgstr ""
+"Ketentuan ini dapat diperbarui seiring versi baru aplikasi. Versi yang berlaku selalu ada di halaman ini."
+
+#: licenses
+msgid "Find In Files – Licenses"
+msgstr "Find In Files – Lisensi"
+
+#: licenses
+msgid "Licenses and libraries"
+msgstr "Lisensi dan pustaka"
+
+#: licenses
+msgid ""
+"Find In Files © 2026 Aleš Brunner. The app uses these third-party libraries:"
+msgstr ""
+"Find In Files © 2026 Aleš Brunner. Aplikasi ini menggunakan pustaka pihak ketiga berikut:"
+
+#: apps
+msgid "Find In Files – More apps"
+msgstr "Find In Files – Aplikasi lain"
+
+#: apps
+msgid "More apps by the author"
+msgstr "Aplikasi lain dari pembuat"
+
+#: apps
+msgid "Other Android apps by Aleš Brunner."
+msgstr "Aplikasi Android lain dari Aleš Brunner."
+
+#: apps
+msgid ""
+"A swipe keyboard for Android with word prediction, gestures, offline dictation and 35 languages. No internet access, no tracking."
+msgstr ""
+"Keyboard geser untuk Android dengan prediksi kata, gestur, dikte offline, dan 35 bahasa. Tanpa akses internet, tanpa pelacakan."
+
+#: apps
+msgid "Visit the website →"
+msgstr "Kunjungi situs →"
+
+#: apps
+msgid ""
+"Smart food inventory: what is in your fridge, freezer and pantry, what expires soon and what to buy – shared with your whole household."
+msgstr ""
+"Pengelolaan makanan cerdas: apa yang ada di kulkas, freezer, dan dapur, apa yang segera kedaluwarsa, dan apa yang perlu dibeli – dibagikan dengan seluruh rumah tangga."
+

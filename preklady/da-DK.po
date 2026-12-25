@@ -1,0 +1,552 @@
+# Překlad webu Find In Files – Dansk.  Translation of the Find In Files website – Dansk.
+#
+# msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
+# msgid = English original (a whole paragraph / heading / button), msgstr = translation.
+#  • Značky jako <strong>, <em>, <br>, <a href="…">…</a>, <span …> musí v překladu zůstat (text uvnitř se překládá).
+#    Keep HTML tags such as <strong>, <br>, <a href="…">…</a>; translate the text inside them.
+#  • „#, fuzzy“ = nejisté, web to nepoužije (ukáže angličtinu), dokud řádek „#, fuzzy“ nesmažeš.
+#  • Upravovat jde v programu Poedit (zdarma) nebo v textovém editoru. Po nahrání do preklady/ se web sestaví sám.
+msgid ""
+msgstr ""
+"Language: da-DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: index (atribut / attribute) privacy (atribut / attribute) terms (atribut / attribute) licenses (atribut / attribute) apps (atribut / attribute)
+msgid ""
+"Find In Files – search inside PDF, Word, Excel, e-books and subtitles on your phone, NAS and cloud."
+msgstr ""
+"Find In Files – søg inde i PDF, Word, Excel, e-bøger og undertekster på telefonen, din NAS og i skyen."
+
+#: index (atribut / attribute) privacy (atribut / attribute) terms (atribut / attribute) licenses (atribut / attribute) apps (atribut / attribute)
+msgid "Light / dark mode"
+msgstr "Lyst / mørkt tema"
+
+#: index privacy terms licenses apps
+msgid "Home"
+msgstr "Forside"
+
+#: index privacy terms licenses apps
+msgid "Privacy"
+msgstr "Privatliv"
+
+#: index privacy terms licenses apps
+msgid "Terms"
+msgstr "Vilkår"
+
+#: index privacy terms licenses apps
+msgid "Licenses"
+msgstr "Licenser"
+
+#: index privacy terms licenses apps
+msgid "More apps"
+msgstr "Flere apps"
+
+#: index
+msgid "Find a word<br><em>inside your files.</em>"
+msgstr "Find et ord<br><em>inde i dine filer.</em>"
+
+#: index
+msgid "Instantly and offline.<br>On your phone, NAS and in the cloud."
+msgstr "Med det samme og offline.<br>På telefonen, din NAS og i skyen."
+
+#: index
+msgid ""
+"<strong class=\"story\">Like Everything or DocSearch on a computer – now in your pocket.</strong> Find In Files reads the folders you choose once, keeps their text in an index on your phone and then finds any word or phrase in an instant."
+msgstr ""
+"<strong class=\"story\">Som Everything eller DocSearch på computeren – nu i lommen.</strong> Find In Files læser de mapper, du vælger, én gang, gemmer deres tekst i et indeks på telefonen og finder derefter ethvert ord eller udtryk på et øjeblik."
+
+#: index
+msgid "No more opening ten PDFs to find the one with the invoice number."
+msgstr "Slut med at åbne ti PDF’er for at finde den med fakturanummeret."
+
+#: index
+msgid "Open Google Play"
+msgstr "Åbn Google Play"
+
+#: index
+msgid "Watch the video"
+msgstr "Se videoen"
+
+#: index (atribut / attribute)
+msgid "Play video"
+msgstr "Afspil video"
+
+#: index
+msgid "Features"
+msgstr "Funktioner"
+
+#: index
+msgid "Search inside files"
+msgstr "Søgning i indholdet"
+
+#: index
+msgid "Words in PDF, Word, Excel and more, found in a flash."
+msgstr "Ord i PDF, Word, Excel og mere – fundet på et øjeblik."
+
+#: index
+msgid "Preview"
+msgstr "Forhåndsvisning"
+
+#: index
+msgid "Matches highlighted, Previous and Next at your thumb."
+msgstr "Fremhævede fund, Forrige og Næste under tommelfingeren."
+
+#: index
+msgid "Smart search"
+msgstr "Smart søgning"
+
+#: index
+msgid "Exact phrase, OR, exclusions and word forms."
+msgstr "Præcis frase, ELLER, udelukkelser og ordformer."
+
+#: index
+msgid "Movies, music, photos"
+msgstr "Film, musik, fotos"
+
+#: index
+msgid "By name, artist, album or description."
+msgstr "Efter navn, kunstner, album eller beskrivelse."
+
+#: index
+msgid "Text from photos"
+msgstr "Tekst fra fotos"
+
+#: index
+msgid "Reads photos and scans – offline."
+msgstr "Læser fotos og scanninger – offline."
+
+#: index
+msgid "Many formats"
+msgstr "Mange formater"
+
+#: index
+msgid "Documents, spreadsheets, e-books, subtitles, ZIP."
+msgstr "Dokumenter, regneark, e-bøger, undertekster, ZIP."
+
+#: index
+msgid "Your folders"
+msgstr "Dine mapper"
+
+#: index
+msgid "Phone storage and card – only where you choose."
+msgstr "Telefonhukommelse og kort – kun hvor du vil."
+
+#: index
+msgid "NAS and cloud"
+msgstr "NAS og sky"
+
+#: index
+msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+
+#: index
+msgid "The index stays on your phone."
+msgstr "Indekset bliver på din telefon."
+
+#: index
+msgid "Free / Pro"
+msgstr "Free / Pro"
+
+#: index
+msgid "Free on your phone, Pro as a one-time purchase."
+msgstr "Gratis på telefonen, Pro som engangskøb."
+
+#: index
+msgid "One word, every file."
+msgstr "Ét ord, alle filer."
+
+#: index
+msgid ""
+"Type a word and Find In Files shows every file that contains it, with the matching line and the number of matches. Case and accents don’t matter, and results appear as you type – even across thousands of files. Sort by matches, name, date or size, and narrow the list by file type with one tap."
+msgstr ""
+"Skriv et ord, og Find In Files viser hver fil, der indeholder det, med linjen, hvor det står, og antallet af fund. Store og små bogstaver og accenter er ligegyldige, og resultaterne dukker op, mens du skriver – selv blandt tusindvis af filer. Sortér efter fund, navn, dato eller størrelse, og afgræns listen efter filtype med ét tryk."
+
+#: index
+msgid "Straight to the right line."
+msgstr "Direkte til den rigtige linje."
+
+#: index
+msgid ""
+"Tap a result to open it in the built-in preview with every match highlighted. Previous and Next in the bottom bar take you from match to match, and you can change the search right in the preview. Need the text elsewhere? Select the lines around a match and copy or share them. The app icon opens the file in its usual app."
+msgstr ""
+"Tryk på et resultat for at åbne det i den indbyggede forhåndsvisning med alle fund fremhævet. Forrige og Næste i bundlinjen fører dig fra fund til fund, og du kan ændre søgningen direkte i forhåndsvisningen. Skal du bruge teksten et andet sted? Markér linjerne omkring et fund, og kopiér eller del dem. App-ikonet åbner filen i dens sædvanlige app."
+
+#: index
+msgid "Say exactly what you mean."
+msgstr "Sig præcis, hvad du mener."
+
+#: index
+msgid ""
+"Put a phrase in “quotes” to find it word for word, write <strong>invoice | budget</strong> for either word and <strong>-word</strong> to leave files out. Search from the start of a word or anywhere inside it, and turn on word forms so that one search also finds other forms of the word in your language. You can also share text from any app to Find In Files to search for it."
+msgstr ""
+"Sæt en frase i ”anførselstegn” for at finde den ord for ord, skriv <strong>faktura | budget</strong> for et af ordene og <strong>-ord</strong> for at udelukke filer. Søg fra begyndelsen af et ord eller hvor som helst i det, og slå ordformer til, så én søgning også finder andre former af ordet på dit sprog. Du kan også dele tekst fra enhver app til Find In Files for at søge efter den."
+
+#: index
+msgid "Movies, music and photos"
+msgstr "Film, musik og fotos"
+
+#: index
+msgid "Even files with no text inside."
+msgstr "Selv filer helt uden tekst."
+
+#: index
+msgid ""
+"Films, songs and pictures are found by name – music and video also by artist and album, photos by their description. The Files only mode searches just file and folder names, so that one song or film turns up in seconds."
+msgstr ""
+"Film, sange og billeder findes efter navn – musik og video også efter kunstner og album, fotos efter deres beskrivelse. Tilstanden Kun filer søger kun i fil- og mappenavne, så den ene sang eller film dukker op på få sekunder."
+
+#: index
+msgid "Receipts and scans become searchable."
+msgstr "Kvitteringer og scanninger bliver søgbare."
+
+#: index
+msgid ""
+"Turn on OCR and Find In Files reads the text in photos and scanned PDFs – receipts, tickets, notes on a whiteboard. Recognition runs on your phone with no internet, and the text goes into the index like any other."
+msgstr ""
+"Slå OCR til, og Find In Files læser teksten i fotos og scannede PDF’er – kvitteringer, billetter, noter på en tavle. Genkendelsen sker på telefonen uden internet, og teksten kommer i indekset som al anden tekst."
+
+#: index
+msgid "Almost anything with text in it."
+msgstr "Næsten alt, der indeholder tekst."
+
+#: index
+msgid ""
+"Documents (PDF, DOCX, DOC, ODT, RTF, TXT), spreadsheets and presentations (XLSX, XLS, PPTX, PPT, ODS, ODP, CSV), e-books (EPUB, FB2), subtitles (SRT, VTT, ASS, SUB), web pages and ZIP archives. You choose which formats to search inside – everything else can still be found by name."
+msgstr ""
+"Dokumenter (PDF, DOCX, DOC, ODT, RTF, TXT), regneark og præsentationer (XLSX, XLS, PPTX, PPT, ODS, ODP, CSV), e-bøger (EPUB, FB2), undertekster (SRT, VTT, ASS, SUB), websider og ZIP-arkiver. Du vælger, i hvilke formater der søges i indholdet – alt andet kan stadig findes efter navn."
+
+#: index
+msgid "You decide where it looks."
+msgstr "Du bestemmer, hvor der søges."
+
+#: index
+msgid ""
+"Pick the folders on your phone or memory card, or the whole storage, and leave out subfolders you don’t need. The index updates in the background with new files first, and files you edit are read again when you come back."
+msgstr ""
+"Vælg mapper på telefonen eller hukommelseskortet, eller hele lageret, og udelad undermapper, du ikke har brug for. Indekset opdateres i baggrunden, nye filer først, og filer, du redigerer, læses igen, når du vender tilbage."
+
+#: index
+msgid "Your home server in your pocket."
+msgstr "Din hjemmeserver i lommen."
+
+#: index
+msgid ""
+"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox or OneDrive, or pCloud, Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
+msgstr ""
+"Tilføj din NAS eller server via Samba, WebDAV, SFTP eller Nextcloud, forbind Dropbox eller OneDrive, eller pCloud, Koofr og andre skyer via WebDAV. Søg efter filnavn, eller slå søgning i filer til – teksten hentes én gang under indekseringen (som standard kun via wi-fi). Hjemme bruger appen hurtig Samba, ude automatisk WebDAV."
+
+#: index
+msgid "Your files stay yours."
+msgstr "Dine filer forbliver dine."
+
+#: index
+msgid ""
+"<strong class=\"story\">The index stays on your phone.</strong> No FiF account, no ads, no tracking. The app connects only to storage you add yourself, passwords are stored encrypted and cloud access is read-only."
+msgstr ""
+"<strong class=\"story\">Indekset bliver på din telefon.</strong> Ingen FiF-konto, ingen reklamer, ingen sporing. Appen forbinder kun til lagre, du selv tilføjer, adgangskoder gemmes krypteret, og adgangen til skyen er skrivebeskyttet."
+
+#: index
+msgid "Privacy policy →"
+msgstr "Privatlivspolitik →"
+
+#: index
+msgid "Start free, unlock everything once."
+msgstr "Start gratis, lås op for alt én gang."
+
+#: index
+msgid ""
+"Find In Files is free to use on your phone. Pro is a one-time payment via Google Play, no subscription. Pro works on all your phones with the same Google account."
+msgstr ""
+"Find In Files er gratis på din telefon. Pro er en engangsbetaling via Google Play, intet abonnement. Pro virker på alle dine telefoner med den samme Google-konto."
+
+#: index
+msgid "Free forever"
+msgstr "Gratis for altid"
+
+#: index
+msgid "Search on your phone (internal storage and card)"
+msgstr "Søgning på telefonen (internt lager og kort)"
+
+#: index
+msgid "Text search in PDF, TXT, Word, Excel, PowerPoint"
+msgstr "Tekstsøgning i PDF, TXT, Word, Excel, PowerPoint"
+
+#: index
+msgid "Other files by name (movies, music, photos…)"
+msgstr "Andre filer efter navn (film, musik, fotos…)"
+
+#: index
+msgid "All search results"
+msgstr "Alle søgeresultater"
+
+#: index
+msgid "5 opens a day in the Find In Files preview"
+msgstr "5 åbninger om dagen i Find In Files-eksemplet"
+
+#: index
+msgid "1 open a day in another app"
+msgstr "1 åbning om dagen i en anden app"
+
+#: index
+msgid "Everything in Free, plus"
+msgstr "Alt i Free, plus"
+
+#: index
+msgid "Unlimited preview and opening in other apps"
+msgstr "Ubegrænset eksempel og åbning i andre apps"
+
+#: index
+msgid "Text search in all formats (e-books, subtitles, ODT, RTF, HTML, ZIP…)"
+msgstr ""
+"Tekstsøgning i alle formater (e-bøger, undertekster, ODT, RTF, HTML, ZIP…)"
+
+#: index
+msgid "Filtering results by file type"
+msgstr "Filtrering af resultater efter filtype"
+
+#: index
+msgid ""
+"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, more clouds over WebDAV, including search inside files"
+msgstr ""
+"Netværkslager og sky – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, flere skyer via WebDAV, inklusive søgning i filer"
+
+#: index
+msgid "Reading text from photos and scans (OCR)"
+msgstr "Læsning af tekst fra fotos og scanninger (OCR)"
+
+#: index
+msgid ""
+"<span class=\"o1\">Stop looking for files.</span>Start finding what’s inside them."
+msgstr ""
+"<span class=\"o1\">Stop med at lede efter filer.</span>Begynd at finde det, der står i dem."
+
+#: privacy
+msgid "Find In Files – Privacy Policy"
+msgstr "Find In Files – Privatlivspolitik"
+
+#: privacy
+msgid "Privacy Policy"
+msgstr "Privatlivspolitik"
+
+#: privacy terms
+msgid "Last updated: 24 December 2026"
+msgstr "Senest opdateret: 24. december 2026"
+
+#: privacy
+msgid ""
+"Find In Files is a file search app. The developer receives no data from the app – none of your files, texts, search terms or credentials. The app has no accounts, no ads, no analytics and no tracking."
+msgstr ""
+"Find In Files er en app til søgning i filer. Udvikleren modtager ingen data fra appen – ingen af dine filer, tekster, søgeord eller loginoplysninger. Appen har ingen konti, ingen reklamer, ingen analyse og ingen sporing."
+
+#: privacy
+msgid "Files on your device"
+msgstr "Filer på din enhed"
+
+#: privacy
+msgid ""
+"The app reads only the folders you choose. To search the whole storage it may ask for the “All files access” permission. Files are only read, never changed or sent anywhere."
+msgstr ""
+"Appen læser kun de mapper, du vælger. For at søge i hele lageret kan den bede om tilladelsen ”Adgang til alle filer”. Filerne læses kun, ændres aldrig og sendes aldrig nogen steder hen."
+
+#: privacy
+msgid ""
+"The search index (text from your files) is stored only in the app's private storage on your device. Uninstalling the app deletes it."
+msgstr ""
+"Søgeindekset (tekst fra dine filer) gemmes kun i appens private lager på din enhed. Når appen afinstalleres, slettes det."
+
+#: privacy
+msgid "Network storage (optional)"
+msgstr "Netværkslager (valgfrit)"
+
+#: privacy
+msgid ""
+"The internet permission is used to connect to network storage you add yourself (your NAS or server over Samba, WebDAV or SFTP). The connection goes directly from your phone to your storage, not through any developer server."
+msgstr ""
+"Internettilladelsen bruges til at forbinde til netværkslager, du selv tilføjer (din NAS eller server via Samba, WebDAV eller SFTP). Forbindelsen går direkte fra telefonen til dit lager, ikke via nogen af udviklerens servere."
+
+#: privacy
+msgid ""
+"From network storage the app reads the list of files (names, sizes, dates) and opens a file only when you ask for it. If you turn on “Search inside files” for a storage, files with text are also downloaded during indexing; only the extracted text is kept in the index on your device."
+msgstr ""
+"Fra netværkslageret læser appen fillisten (navne, størrelser, datoer) og åbner kun en fil, når du beder om det. Hvis du slår ”Søg i filer” til for et lager, hentes filer med tekst også under indekseringen; kun den udtrukne tekst gemmes i indekset på din enhed."
+
+#: privacy
+msgid ""
+"The address, user name and password of your storage are stored only on your device; the password is encrypted using the Android Keystore. Removing the storage deletes them."
+msgstr ""
+"Adresse, brugernavn og adgangskode til dit lager gemmes kun på din enhed; adgangskoden krypteres med Android Keystore. Når lageret fjernes, slettes de."
+
+#: privacy
+msgid "Cloud storage (optional)"
+msgstr "Skylager (valgfrit)"
+
+#: privacy
+msgid ""
+"You can connect your own Dropbox or OneDrive account. You sign in on the provider's own page in your web browser; the app never sees your password."
+msgstr ""
+"Du kan forbinde din egen Dropbox- eller OneDrive-konto. Du logger ind på udbyderens egen side i din browser; appen ser aldrig din adgangskode."
+
+#: privacy
+msgid ""
+"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox or Microsoft account settings."
+msgstr ""
+"Appen beder kun om læseadgang. Når du har logget ind, giver udbyderen appen en adgangsnøgle (token), som kun gemmes på din enhed, krypteret med Android Keystore. Når lageret fjernes i appen, slettes den; du kan også til enhver tid tilbagekalde adgangen i indstillingerne for din Dropbox- eller Microsoft-konto."
+
+#: privacy
+msgid ""
+"The app communicates directly with Dropbox or Microsoft (Microsoft Graph), not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
+msgstr ""
+"Appen kommunikerer direkte med Dropbox eller Microsoft (Microsoft Graph), ikke via nogen af udviklerens servere. Den læser fillisten (navne, størrelser, datoer) for at søge efter navn og henter en fil, når du åbner den, eller under indekseringen, hvis du slår ”Søg i filer” til."
+
+#: privacy
+msgid ""
+"Other clouds (for example pCloud, Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
+msgstr ""
+"Andre skyer (for eksempel pCloud, Yandex Disk eller Koofr) forbindes via WebDAV og behandles som netværkslageret ovenfor."
+
+#: privacy
+msgid ""
+"Use of these services is also governed by the provider's own privacy policy."
+msgstr ""
+"Brugen af disse tjenester er også underlagt den enkelte udbyders privatlivspolitik."
+
+#: privacy
+msgid "Text recognition (OCR)"
+msgstr "Tekstgenkendelse (OCR)"
+
+#: privacy
+msgid ""
+"OCR is off by default. If you turn it on, it uses the Google ML Kit library, which recognises text on your device. Neither images, their text nor any technical data are sent anywhere – the diagnostics reporting of this library is disabled in the app."
+msgstr ""
+"OCR er slået fra som standard. Hvis du slår det til, bruger det biblioteket Google ML Kit, der genkender tekst på din enhed. Hverken billeder, deres tekst eller tekniske data sendes nogen steder hen – bibliotekets diagnoserapportering er slået fra i appen."
+
+#: privacy
+msgid "Purchases"
+msgstr "Køb"
+
+#: privacy
+msgid ""
+"Find In Files Pro is a one-time purchase handled by Google Play. The developer never sees your payment card details; the app only checks with Google Play whether Pro has been bought."
+msgstr ""
+"Find In Files Pro er et engangskøb, der håndteres af Google Play. Udvikleren ser aldrig dine kortoplysninger; appen tjekker kun hos Google Play, om Pro er købt."
+
+#: privacy terms
+msgid "Contact"
+msgstr "Kontakt"
+
+#: terms
+msgid "Find In Files – Terms of Use"
+msgstr "Find In Files – Brugsvilkår"
+
+#: terms
+msgid "Terms of Use"
+msgstr "Brugsvilkår"
+
+#: terms
+msgid ""
+"By installing or using Find In Files (“the app”) you agree to these terms."
+msgstr ""
+"Ved at installere eller bruge Find In Files (”appen”) accepterer du disse vilkår."
+
+#: terms
+msgid "The app"
+msgstr "Appen"
+
+#: terms
+msgid ""
+"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, WebDAV clouds). It only reads your files and never changes or deletes them."
+msgstr ""
+"Appen søger i filer på din enhed og i lagre, du selv forbinder (NAS, server, Dropbox, OneDrive, WebDAV-skyer). Den læser kun dine filer og ændrer eller sletter dem aldrig."
+
+#: terms
+msgid ""
+"The basic (Free) version is free of charge. Find In Files Pro is a one-time purchase through Google Play; Google Play's terms and refund policy apply to the purchase."
+msgstr ""
+"Grundversionen (Free) er gratis. Find In Files Pro er et engangskøb via Google Play; Google Plays vilkår og refusionspolitik gælder for købet."
+
+#: terms
+msgid "Your responsibility"
+msgstr "Dit ansvar"
+
+#: terms
+msgid ""
+"Connect only storage and accounts you are allowed to use, and keep your device secure."
+msgstr ""
+"Forbind kun lagre og konti, du har ret til at bruge, og hold din enhed sikker."
+
+#: terms
+msgid ""
+"Use of Dropbox, OneDrive and other services is also governed by their own terms."
+msgstr ""
+"Brugen af Dropbox, OneDrive og andre tjenester er også underlagt deres egne vilkår."
+
+#: terms
+msgid "No warranty"
+msgstr "Ingen garanti"
+
+#: terms
+msgid ""
+"The app is provided “as is”, without any warranty. The developer is not liable for any damage or data loss arising from its use, to the extent permitted by law. Search results may be incomplete, for example when a file cannot be read."
+msgstr ""
+"Appen leveres ”som den er” uden nogen form for garanti. I det omfang loven tillader det, er udvikleren ikke ansvarlig for skader eller datatab som følge af brugen. Søgeresultater kan være ufuldstændige, for eksempel når en fil ikke kan læses."
+
+#: terms
+msgid ""
+"How the app handles data is described in the <a href=\"privacy.html\">privacy policy</a>."
+msgstr ""
+"Hvordan appen håndterer data, er beskrevet i <a href=\"privacy.html\">privatlivspolitikken</a>."
+
+#: terms
+msgid "Changes"
+msgstr "Ændringer"
+
+#: terms
+msgid ""
+"These terms may be updated with new versions of the app. The current version is always on this page."
+msgstr ""
+"Vilkårene kan blive opdateret med nye versioner af appen. Den gældende version står altid på denne side."
+
+#: licenses
+msgid "Find In Files – Licenses"
+msgstr "Find In Files – Licenser"
+
+#: licenses
+msgid "Licenses and libraries"
+msgstr "Licenser og biblioteker"
+
+#: licenses
+msgid ""
+"Find In Files © 2026 Aleš Brunner. The app uses these third-party libraries:"
+msgstr ""
+"Find In Files © 2026 Aleš Brunner. Appen bruger disse tredjepartsbiblioteker:"
+
+#: apps
+msgid "Find In Files – More apps"
+msgstr "Find In Files – Flere apps"
+
+#: apps
+msgid "More apps by the author"
+msgstr "Flere apps fra udvikleren"
+
+#: apps
+msgid "Other Android apps by Aleš Brunner."
+msgstr "Andre Android-apps af Aleš Brunner."
+
+#: apps
+msgid ""
+"A swipe keyboard for Android with word prediction, gestures, offline dictation and 35 languages. No internet access, no tracking."
+msgstr ""
+"Et swipe-tastatur til Android med ordforslag, bevægelser, offline-diktering og 35 sprog. Ingen internetadgang, ingen sporing."
+
+#: apps
+msgid "Visit the website →"
+msgstr "Besøg websitet →"
+
+#: apps
+msgid ""
+"Smart food inventory: what is in your fridge, freezer and pantry, what expires soon and what to buy – shared with your whole household."
+msgstr ""
+"Smart madlager: hvad der er i køleskab, fryser og spisekammer, hvad der snart udløber, og hvad der skal købes – delt med hele husstanden."
+

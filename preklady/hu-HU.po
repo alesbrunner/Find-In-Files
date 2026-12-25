@@ -1,0 +1,553 @@
+# Překlad webu Find In Files – Magyar.  Translation of the Find In Files website – Magyar.
+#
+# msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
+# msgid = English original (a whole paragraph / heading / button), msgstr = translation.
+#  • Značky jako <strong>, <em>, <br>, <a href="…">…</a>, <span …> musí v překladu zůstat (text uvnitř se překládá).
+#    Keep HTML tags such as <strong>, <br>, <a href="…">…</a>; translate the text inside them.
+#  • „#, fuzzy“ = nejisté, web to nepoužije (ukáže angličtinu), dokud řádek „#, fuzzy“ nesmažeš.
+#  • Upravovat jde v programu Poedit (zdarma) nebo v textovém editoru. Po nahrání do preklady/ se web sestaví sám.
+msgid ""
+msgstr ""
+"Language: hu-HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: index (atribut / attribute) privacy (atribut / attribute) terms (atribut / attribute) licenses (atribut / attribute) apps (atribut / attribute)
+msgid ""
+"Find In Files – search inside PDF, Word, Excel, e-books and subtitles on your phone, NAS and cloud."
+msgstr ""
+"Find In Files – keresés PDF-, Word- és Excel-fájlokban, e-könyvekben és feliratokban a telefonon, a NAS-on és a felhőben."
+
+#: index (atribut / attribute) privacy (atribut / attribute) terms (atribut / attribute) licenses (atribut / attribute) apps (atribut / attribute)
+msgid "Light / dark mode"
+msgstr "Világos / sötét mód"
+
+#: index privacy terms licenses apps
+msgid "Home"
+msgstr "Kezdőlap"
+
+#: index privacy terms licenses apps
+msgid "Privacy"
+msgstr "Adatvédelem"
+
+#: index privacy terms licenses apps
+msgid "Terms"
+msgstr "Feltételek"
+
+#: index privacy terms licenses apps
+msgid "Licenses"
+msgstr "Licencek"
+
+#: index privacy terms licenses apps
+msgid "More apps"
+msgstr "További alkalmazások"
+
+#: index
+msgid "Find a word<br><em>inside your files.</em>"
+msgstr "Találja meg a szót<br><em>a fájljaiban.</em>"
+
+#: index
+msgid "Instantly and offline.<br>On your phone, NAS and in the cloud."
+msgstr "Azonnal és offline.<br>A telefonon, a NAS-on és a felhőben."
+
+#: index
+msgid ""
+"<strong class=\"story\">Like Everything or DocSearch on a computer – now in your pocket.</strong> Find In Files reads the folders you choose once, keeps their text in an index on your phone and then finds any word or phrase in an instant."
+msgstr ""
+"<strong class=\"story\">Mint az Everything vagy a DocSearch a számítógépen – most a zsebében.</strong> A Find In Files egyszer beolvassa a kiválasztott mappákat, a szövegüket indexben tárolja a telefonon, majd bármilyen szót vagy kifejezést egy pillanat alatt megtalál."
+
+#: index
+msgid "No more opening ten PDFs to find the one with the invoice number."
+msgstr ""
+"Nem kell többé tíz PDF-et megnyitni, hogy megtalálja azt, amelyikben a számlaszám van."
+
+#: index
+msgid "Open Google Play"
+msgstr "Google Play megnyitása"
+
+#: index
+msgid "Watch the video"
+msgstr "Videó megtekintése"
+
+#: index (atribut / attribute)
+msgid "Play video"
+msgstr "Videó lejátszása"
+
+#: index
+msgid "Features"
+msgstr "Funkciók"
+
+#: index
+msgid "Search inside files"
+msgstr "Keresés a tartalomban"
+
+#: index
+msgid "Words in PDF, Word, Excel and more, found in a flash."
+msgstr "Szavak PDF-ben, Wordben, Excelben és máshol – egy pillanat alatt."
+
+#: index
+msgid "Preview"
+msgstr "Előnézet"
+
+#: index
+msgid "Matches highlighted, Previous and Next at your thumb."
+msgstr "Kiemelt találatok, Előző és Következő a hüvelykujja alatt."
+
+#: index
+msgid "Smart search"
+msgstr "Okos keresés"
+
+#: index
+msgid "Exact phrase, OR, exclusions and word forms."
+msgstr "Pontos kifejezés, VAGY, kizárás és szóalakok."
+
+#: index
+msgid "Movies, music, photos"
+msgstr "Filmek, zene, fotók"
+
+#: index
+msgid "By name, artist, album or description."
+msgstr "Név, előadó, album vagy leírás alapján."
+
+#: index
+msgid "Text from photos"
+msgstr "Szöveg fotókról"
+
+#: index
+msgid "Reads photos and scans – offline."
+msgstr "Olvassa a fotókat és szkenneléseket – offline."
+
+#: index
+msgid "Many formats"
+msgstr "Rengeteg formátum"
+
+#: index
+msgid "Documents, spreadsheets, e-books, subtitles, ZIP."
+msgstr "Dokumentumok, táblázatok, e-könyvek, feliratok, ZIP."
+
+#: index
+msgid "Your folders"
+msgstr "Az Ön mappái"
+
+#: index
+msgid "Phone storage and card – only where you choose."
+msgstr "Telefon tárhelye és kártya – csak ott, ahol szeretné."
+
+#: index
+msgid "NAS and cloud"
+msgstr "NAS és felhő"
+
+#: index
+msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+
+#: index
+msgid "The index stays on your phone."
+msgstr "Az index a telefonján marad."
+
+#: index
+msgid "Free / Pro"
+msgstr "Free / Pro"
+
+#: index
+msgid "Free on your phone, Pro as a one-time purchase."
+msgstr "A telefonon ingyenes, a Pro egyszeri vásárlás."
+
+#: index
+msgid "One word, every file."
+msgstr "Egy szó, minden fájl."
+
+#: index
+msgid ""
+"Type a word and Find In Files shows every file that contains it, with the matching line and the number of matches. Case and accents don’t matter, and results appear as you type – even across thousands of files. Sort by matches, name, date or size, and narrow the list by file type with one tap."
+msgstr ""
+"Írjon be egy szót, és a Find In Files megmutat minden fájlt, amely tartalmazza, a találat sorával és a találatok számával. A kis- és nagybetű és az ékezetek nem számítanak, a találatok pedig már gépelés közben megjelennek – akár több ezer fájl között is. Rendezze találatok, név, dátum vagy méret szerint, és egy koppintással szűkítse a listát fájltípus szerint."
+
+#: index
+msgid "Straight to the right line."
+msgstr "Egyenesen a megfelelő sorhoz."
+
+#: index
+msgid ""
+"Tap a result to open it in the built-in preview with every match highlighted. Previous and Next in the bottom bar take you from match to match, and you can change the search right in the preview. Need the text elsewhere? Select the lines around a match and copy or share them. The app icon opens the file in its usual app."
+msgstr ""
+"Koppintson egy találatra, és megnyílik a beépített előnézetben, az összes találatot kiemelve. Az alsó sáv Előző és Következő gombja találatról találatra visz, a keresést pedig közvetlenül az előnézetben is módosíthatja. Máshol van szüksége a szövegre? Jelölje ki a találat körüli sorokat, és másolja vagy ossza meg őket. Az alkalmazásikon a fájlt a szokásos alkalmazásában nyitja meg."
+
+#: index
+msgid "Say exactly what you mean."
+msgstr "Mondja meg pontosan, mit keres."
+
+#: index
+msgid ""
+"Put a phrase in “quotes” to find it word for word, write <strong>invoice | budget</strong> for either word and <strong>-word</strong> to leave files out. Search from the start of a word or anywhere inside it, and turn on word forms so that one search also finds other forms of the word in your language. You can also share text from any app to Find In Files to search for it."
+msgstr ""
+"Tegyen egy kifejezést „idézőjelbe”, hogy szóról szóra megtalálja, írja be: <strong>számla | költségvetés</strong>, ha bármelyik szó jó, és <strong>-szó</strong>, ha fájlokat akar kizárni. Kereshet a szó elejétől vagy bárhol a szón belül, és bekapcsolhatja a szóalakokat, hogy egy keresés a szó más alakjait is megtalálja az Ön nyelvén. Bármely alkalmazásból meg is oszthat szöveget a Find In Files alkalmazással, hogy rákeressen."
+
+#: index
+msgid "Movies, music and photos"
+msgstr "Filmek, zene és fotók"
+
+#: index
+msgid "Even files with no text inside."
+msgstr "Még a szöveg nélküli fájlok is."
+
+#: index
+msgid ""
+"Films, songs and pictures are found by name – music and video also by artist and album, photos by their description. The Files only mode searches just file and folder names, so that one song or film turns up in seconds."
+msgstr ""
+"A filmek, dalok és képek név alapján kereshetők – a zene és a videó előadó és album, a fotók leírás alapján is. A Csak fájlok mód csak a fájl- és mappanevekben keres, így az az egy dal vagy film másodpercek alatt előkerül."
+
+#: index
+msgid "Receipts and scans become searchable."
+msgstr "A blokkok és szkennelések is kereshetők."
+
+#: index
+msgid ""
+"Turn on OCR and Find In Files reads the text in photos and scanned PDFs – receipts, tickets, notes on a whiteboard. Recognition runs on your phone with no internet, and the text goes into the index like any other."
+msgstr ""
+"Kapcsolja be az OCR-t, és a Find In Files elolvassa a szöveget a fotókon és a szkennelt PDF-ekben – blokkok, jegyek, jegyzetek a tábláról. A felismerés a telefonon, internet nélkül történik, és a szöveg ugyanúgy az indexbe kerül, mint bármely más."
+
+#: index
+msgid "Almost anything with text in it."
+msgstr "Szinte minden, amiben szöveg van."
+
+#: index
+msgid ""
+"Documents (PDF, DOCX, DOC, ODT, RTF, TXT), spreadsheets and presentations (XLSX, XLS, PPTX, PPT, ODS, ODP, CSV), e-books (EPUB, FB2), subtitles (SRT, VTT, ASS, SUB), web pages and ZIP archives. You choose which formats to search inside – everything else can still be found by name."
+msgstr ""
+"Dokumentumok (PDF, DOCX, DOC, ODT, RTF, TXT), táblázatok és bemutatók (XLSX, XLS, PPTX, PPT, ODS, ODP, CSV), e-könyvek (EPUB, FB2), feliratok (SRT, VTT, ASS, SUB), weboldalak és ZIP-archívumok. Ön választja ki, mely formátumokban keressen a tartalomban – minden más név alapján így is megtalálható."
+
+#: index
+msgid "You decide where it looks."
+msgstr "Ön dönti el, hol keressen."
+
+#: index
+msgid ""
+"Pick the folders on your phone or memory card, or the whole storage, and leave out subfolders you don’t need. The index updates in the background with new files first, and files you edit are read again when you come back."
+msgstr ""
+"Válassza ki a mappákat a telefonon vagy a memóriakártyán, vagy a teljes tárhelyet, és hagyja ki a felesleges almappákat. Az index a háttérben frissül, előbb az új fájlok, a szerkesztett fájlokat pedig visszatéréskor újraolvassa."
+
+#: index
+msgid "Your home server in your pocket."
+msgstr "Az otthoni szerver a zsebében."
+
+#: index
+msgid ""
+"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox or OneDrive, or pCloud, Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
+msgstr ""
+"Adja hozzá NAS-át vagy szerverét Sambán, WebDAV-on, SFTP-n vagy Nextcloudon keresztül, csatlakoztassa a Dropboxot vagy a OneDrive-ot, illetve a pCloudot, a Koofrt és más felhőket WebDAV-on át. Keressen fájlnév szerint, vagy kapcsolja be a fájlokon belüli keresést – a szöveg egyszer töltődik le az indexeléskor (alapértelmezés szerint csak Wi-Fi-n). Otthon az alkalmazás a gyors Sambát használja, házon kívül automatikusan a WebDAV-ot."
+
+#: index
+msgid "Your files stay yours."
+msgstr "A fájljai az Öné maradnak."
+
+#: index
+msgid ""
+"<strong class=\"story\">The index stays on your phone.</strong> No FiF account, no ads, no tracking. The app connects only to storage you add yourself, passwords are stored encrypted and cloud access is read-only."
+msgstr ""
+"<strong class=\"story\">Az index a telefonján marad.</strong> Nincs FiF-fiók, nincs reklám, nincs követés. Az alkalmazás csak az Ön által hozzáadott tárhelyekhez csatlakozik, a jelszavakat titkosítva tárolja, a felhőhozzáférés pedig csak olvasási."
+
+#: index
+msgid "Privacy policy →"
+msgstr "Adatvédelmi irányelvek →"
+
+#: index
+msgid "Start free, unlock everything once."
+msgstr "Kezdje ingyen, oldjon fel mindent egyszer."
+
+#: index
+msgid ""
+"Find In Files is free to use on your phone. Pro is a one-time payment via Google Play, no subscription. Pro works on all your phones with the same Google account."
+msgstr ""
+"A Find In Files a telefonján ingyenes. A Pro egyszeri fizetés a Google Playen, előfizetés nélkül. A Pro minden telefonján működik ugyanazzal a Google-fiókkal."
+
+#: index
+msgid "Free forever"
+msgstr "Örökre ingyenes"
+
+#: index
+msgid "Search on your phone (internal storage and card)"
+msgstr "Keresés a telefonon (belső tárhely és kártya)"
+
+#: index
+msgid "Text search in PDF, TXT, Word, Excel, PowerPoint"
+msgstr "Szöveges keresés PDF, TXT, Word, Excel, PowerPoint fájlokban"
+
+#: index
+msgid "Other files by name (movies, music, photos…)"
+msgstr "Más fájlok név szerint (filmek, zene, fotók…)"
+
+#: index
+msgid "All search results"
+msgstr "Az összes keresési eredmény"
+
+#: index
+msgid "5 opens a day in the Find In Files preview"
+msgstr "Napi 5 megnyitás a Find In Files előnézetében"
+
+#: index
+msgid "1 open a day in another app"
+msgstr "Napi 1 megnyitás másik alkalmazásban"
+
+#: index
+msgid "Everything in Free, plus"
+msgstr "Minden, ami a Free-ben, és még"
+
+#: index
+msgid "Unlimited preview and opening in other apps"
+msgstr "Korlátlan előnézet és megnyitás más alkalmazásokban"
+
+#: index
+msgid "Text search in all formats (e-books, subtitles, ODT, RTF, HTML, ZIP…)"
+msgstr ""
+"Szöveges keresés minden formátumban (e-könyvek, feliratok, ODT, RTF, HTML, ZIP…)"
+
+#: index
+msgid "Filtering results by file type"
+msgstr "Eredmények szűrése fájltípus szerint"
+
+#: index
+msgid ""
+"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, more clouds over WebDAV, including search inside files"
+msgstr ""
+"Hálózati tárhely és felhő – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, további felhők WebDAV-on, a fájlokon belüli kereséssel együtt"
+
+#: index
+msgid "Reading text from photos and scans (OCR)"
+msgstr "Szöveg olvasása fotókról és szkennelt képekről (OCR)"
+
+#: index
+msgid ""
+"<span class=\"o1\">Stop looking for files.</span>Start finding what’s inside them."
+msgstr ""
+"<span class=\"o1\">Ne fájlokat keressen.</span>Találja meg, mi van bennük."
+
+#: privacy
+msgid "Find In Files – Privacy Policy"
+msgstr "Find In Files – Adatvédelmi irányelvek"
+
+#: privacy
+msgid "Privacy Policy"
+msgstr "Adatvédelmi irányelvek"
+
+#: privacy terms
+msgid "Last updated: 24 December 2026"
+msgstr "Utolsó frissítés: 2026. december 24."
+
+#: privacy
+msgid ""
+"Find In Files is a file search app. The developer receives no data from the app – none of your files, texts, search terms or credentials. The app has no accounts, no ads, no analytics and no tracking."
+msgstr ""
+"A Find In Files fájlkereső alkalmazás. A fejlesztő semmilyen adatot nem kap az alkalmazástól – sem a fájljait, sem a szövegeit, sem a keresőszavait, sem a hitelesítő adatait. Az alkalmazásban nincs fiók, reklám, analitika és követés."
+
+#: privacy
+msgid "Files on your device"
+msgstr "Fájlok az eszközén"
+
+#: privacy
+msgid ""
+"The app reads only the folders you choose. To search the whole storage it may ask for the “All files access” permission. Files are only read, never changed or sent anywhere."
+msgstr ""
+"Az alkalmazás csak az Ön által kiválasztott mappákat olvassa. A teljes tárhelyen való kereséshez kérheti a „Hozzáférés az összes fájlhoz” engedélyt. A fájlokat csak olvassa, soha nem módosítja és sehová nem küldi."
+
+#: privacy
+msgid ""
+"The search index (text from your files) is stored only in the app's private storage on your device. Uninstalling the app deletes it."
+msgstr ""
+"A keresési index (a fájljai szövege) csak az alkalmazás saját tárhelyén van az eszközén. Az alkalmazás eltávolításakor törlődik."
+
+#: privacy
+msgid "Network storage (optional)"
+msgstr "Hálózati tárhely (opcionális)"
+
+#: privacy
+msgid ""
+"The internet permission is used to connect to network storage you add yourself (your NAS or server over Samba, WebDAV or SFTP). The connection goes directly from your phone to your storage, not through any developer server."
+msgstr ""
+"Az internetengedély az Ön által hozzáadott hálózati tárhelyhez való csatlakozásra szolgál (NAS vagy szerver Sambán, WebDAV-on vagy SFTP-n). A kapcsolat közvetlenül a telefonról a tárhelyére megy, nem a fejlesztő valamely szerverén keresztül."
+
+#: privacy
+msgid ""
+"From network storage the app reads the list of files (names, sizes, dates) and opens a file only when you ask for it. If you turn on “Search inside files” for a storage, files with text are also downloaded during indexing; only the extracted text is kept in the index on your device."
+msgstr ""
+"A hálózati tárhelyről az alkalmazás beolvassa a fájllistát (nevek, méretek, dátumok), és egy fájlt csak akkor nyit meg, ha Ön kéri. Ha egy tárhelynél bekapcsolja a „Keresés a fájlokon belül” opciót, a szöveget tartalmazó fájlok az indexeléskor le is töltődnek; az eszköz indexében csak a kinyert szöveg marad."
+
+#: privacy
+msgid ""
+"The address, user name and password of your storage are stored only on your device; the password is encrypted using the Android Keystore. Removing the storage deletes them."
+msgstr ""
+"A tárhely címe, felhasználóneve és jelszava csak az eszközén tárolódik; a jelszót az Android Keystore titkosítja. A tárhely eltávolításakor ezek törlődnek."
+
+#: privacy
+msgid "Cloud storage (optional)"
+msgstr "Felhőtárhely (opcionális)"
+
+#: privacy
+msgid ""
+"You can connect your own Dropbox or OneDrive account. You sign in on the provider's own page in your web browser; the app never sees your password."
+msgstr ""
+"Csatlakoztathatja saját Dropbox- vagy OneDrive-fiókját. A szolgáltató saját oldalán jelentkezik be a böngészőben; az alkalmazás soha nem látja a jelszavát."
+
+#: privacy
+msgid ""
+"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox or Microsoft account settings."
+msgstr ""
+"Az alkalmazás csak olvasási hozzáférést kér. Bejelentkezés után a szolgáltató hozzáférési kulcsot (tokent) ad az alkalmazásnak, amely csak az eszközén tárolódik, az Android Keystore-ral titkosítva. A tárhely eltávolításakor az alkalmazásban törlődik; a hozzáférést bármikor vissza is vonhatja Dropbox- vagy Microsoft-fiókja beállításaiban."
+
+#: privacy
+msgid ""
+"The app communicates directly with Dropbox or Microsoft (Microsoft Graph), not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
+msgstr ""
+"Az alkalmazás közvetlenül a Dropboxszal vagy a Microsofttal (Microsoft Graph) kommunikál, nem a fejlesztő valamely szerverén keresztül. A név szerinti kereséshez beolvassa a fájllistát (nevek, méretek, dátumok), és letölt egy fájlt, ha megnyitja, vagy az indexeléskor, ha bekapcsolja a „Keresés a fájlokon belül” opciót."
+
+#: privacy
+msgid ""
+"Other clouds (for example pCloud, Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
+msgstr ""
+"Más felhők (például pCloud, Yandex Disk vagy Koofr) WebDAV-on csatlakoznak, és a fenti hálózati tárhelyhez hasonlóan kezelendők."
+
+#: privacy
+msgid ""
+"Use of these services is also governed by the provider's own privacy policy."
+msgstr ""
+"E szolgáltatások használatára az adott szolgáltató adatvédelmi irányelvei is vonatkoznak."
+
+#: privacy
+msgid "Text recognition (OCR)"
+msgstr "Szövegfelismerés (OCR)"
+
+#: privacy
+msgid ""
+"OCR is off by default. If you turn it on, it uses the Google ML Kit library, which recognises text on your device. Neither images, their text nor any technical data are sent anywhere – the diagnostics reporting of this library is disabled in the app."
+msgstr ""
+"Az OCR alapértelmezés szerint ki van kapcsolva. Ha bekapcsolja, a Google ML Kit könyvtárat használja, amely az eszközén ismeri fel a szöveget. Sem a képek, sem a szövegük, sem technikai adatok nem kerülnek elküldésre – a könyvtár diagnosztikai jelentései az alkalmazásban le vannak tiltva."
+
+#: privacy
+msgid "Purchases"
+msgstr "Vásárlások"
+
+#: privacy
+msgid ""
+"Find In Files Pro is a one-time purchase handled by Google Play. The developer never sees your payment card details; the app only checks with Google Play whether Pro has been bought."
+msgstr ""
+"A Find In Files Pro egyszeri vásárlás, amelyet a Google Play kezel. A fejlesztő soha nem látja a bankkártyája adatait; az alkalmazás csak azt ellenőrzi a Google Playnél, hogy megvásárolták-e a Pro verziót."
+
+#: privacy terms
+msgid "Contact"
+msgstr "Kapcsolat"
+
+#: terms
+msgid "Find In Files – Terms of Use"
+msgstr "Find In Files – Felhasználási feltételek"
+
+#: terms
+msgid "Terms of Use"
+msgstr "Felhasználási feltételek"
+
+#: terms
+msgid ""
+"By installing or using Find In Files (“the app”) you agree to these terms."
+msgstr ""
+"A Find In Files („az alkalmazás”) telepítésével vagy használatával elfogadja ezeket a feltételeket."
+
+#: terms
+msgid "The app"
+msgstr "Az alkalmazás"
+
+#: terms
+msgid ""
+"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, WebDAV clouds). It only reads your files and never changes or deletes them."
+msgstr ""
+"Az alkalmazás az eszközén és az Ön által csatlakoztatott tárhelyeken keres fájlokat (NAS, szerver, Dropbox, OneDrive, WebDAV-felhők). A fájljait csak olvassa, soha nem módosítja és nem törli őket."
+
+#: terms
+msgid ""
+"The basic (Free) version is free of charge. Find In Files Pro is a one-time purchase through Google Play; Google Play's terms and refund policy apply to the purchase."
+msgstr ""
+"Az alapverzió (Free) ingyenes. A Find In Files Pro egyszeri vásárlás a Google Playen; a vásárlásra a Google Play feltételei és visszatérítési szabályai vonatkoznak."
+
+#: terms
+msgid "Your responsibility"
+msgstr "Az Ön felelőssége"
+
+#: terms
+msgid ""
+"Connect only storage and accounts you are allowed to use, and keep your device secure."
+msgstr ""
+"Csak olyan tárhelyeket és fiókokat csatlakoztasson, amelyeket jogosult használni, és tartsa biztonságban az eszközét."
+
+#: terms
+msgid ""
+"Use of Dropbox, OneDrive and other services is also governed by their own terms."
+msgstr ""
+"A Dropbox, a OneDrive és más szolgáltatások használatára saját feltételeik is vonatkoznak."
+
+#: terms
+msgid "No warranty"
+msgstr "Nincs garancia"
+
+#: terms
+msgid ""
+"The app is provided “as is”, without any warranty. The developer is not liable for any damage or data loss arising from its use, to the extent permitted by law. Search results may be incomplete, for example when a file cannot be read."
+msgstr ""
+"Az alkalmazást „ahogy van” alapon, mindenféle garancia nélkül biztosítjuk. A törvény által megengedett mértékben a fejlesztő nem felel a használatából eredő károkért vagy adatvesztésért. A keresési eredmények hiányosak lehetnek, például ha egy fájl nem olvasható."
+
+#: terms
+msgid ""
+"How the app handles data is described in the <a href=\"privacy.html\">privacy policy</a>."
+msgstr ""
+"Azt, hogy az alkalmazás hogyan kezeli az adatokat, az <a href=\"privacy.html\">adatvédelmi irányelvek</a> írják le."
+
+#: terms
+msgid "Changes"
+msgstr "Változások"
+
+#: terms
+msgid ""
+"These terms may be updated with new versions of the app. The current version is always on this page."
+msgstr ""
+"Ezek a feltételek az alkalmazás új verzióival frissülhetnek. Az aktuális változat mindig ezen az oldalon található."
+
+#: licenses
+msgid "Find In Files – Licenses"
+msgstr "Find In Files – Licencek"
+
+#: licenses
+msgid "Licenses and libraries"
+msgstr "Licencek és könyvtárak"
+
+#: licenses
+msgid ""
+"Find In Files © 2026 Aleš Brunner. The app uses these third-party libraries:"
+msgstr ""
+"Find In Files © 2026 Aleš Brunner. Az alkalmazás az alábbi külső könyvtárakat használja:"
+
+#: apps
+msgid "Find In Files – More apps"
+msgstr "Find In Files – További alkalmazások"
+
+#: apps
+msgid "More apps by the author"
+msgstr "A szerző további alkalmazásai"
+
+#: apps
+msgid "Other Android apps by Aleš Brunner."
+msgstr "Aleš Brunner további Android-alkalmazásai."
+
+#: apps
+msgid ""
+"A swipe keyboard for Android with word prediction, gestures, offline dictation and 35 languages. No internet access, no tracking."
+msgstr ""
+"Csúsztatós billentyűzet Androidra szójóslással, gesztusokkal, offline diktálással és 35 nyelvvel. Internet-hozzáférés és követés nélkül."
+
+#: apps
+msgid "Visit the website →"
+msgstr "Tovább a weboldalra →"
+
+#: apps
+msgid ""
+"Smart food inventory: what is in your fridge, freezer and pantry, what expires soon and what to buy – shared with your whole household."
+msgstr ""
+"Okos élelmiszer-nyilvántartás: mi van a hűtőben, a fagyasztóban és a kamrában, mi jár le hamarosan és mit kell venni – az egész háztartással megosztva."
+

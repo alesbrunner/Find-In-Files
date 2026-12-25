@@ -1,0 +1,551 @@
+# Překlad webu Find In Files – Italiano.  Translation of the Find In Files website – Italiano.
+#
+# msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
+# msgid = English original (a whole paragraph / heading / button), msgstr = translation.
+#  • Značky jako <strong>, <em>, <br>, <a href="…">…</a>, <span …> musí v překladu zůstat (text uvnitř se překládá).
+#    Keep HTML tags such as <strong>, <br>, <a href="…">…</a>; translate the text inside them.
+#  • „#, fuzzy“ = nejisté, web to nepoužije (ukáže angličtinu), dokud řádek „#, fuzzy“ nesmažeš.
+#  • Upravovat jde v programu Poedit (zdarma) nebo v textovém editoru. Po nahrání do preklady/ se web sestaví sám.
+msgid ""
+msgstr ""
+"Language: it-IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: index (atribut / attribute) privacy (atribut / attribute) terms (atribut / attribute) licenses (atribut / attribute) apps (atribut / attribute)
+msgid ""
+"Find In Files – search inside PDF, Word, Excel, e-books and subtitles on your phone, NAS and cloud."
+msgstr ""
+"Find In Files – cerca dentro PDF, Word, Excel, e-book e sottotitoli sul telefono, sul NAS e nel cloud."
+
+#: index (atribut / attribute) privacy (atribut / attribute) terms (atribut / attribute) licenses (atribut / attribute) apps (atribut / attribute)
+msgid "Light / dark mode"
+msgstr "Modalità chiara / scura"
+
+#: index privacy terms licenses apps
+msgid "Home"
+msgstr "Home"
+
+#: index privacy terms licenses apps
+msgid "Privacy"
+msgstr "Privacy"
+
+#: index privacy terms licenses apps
+msgid "Terms"
+msgstr "Termini"
+
+#: index privacy terms licenses apps
+msgid "Licenses"
+msgstr "Licenze"
+
+#: index privacy terms licenses apps
+msgid "More apps"
+msgstr "Altre app"
+
+#: index
+msgid "Find a word<br><em>inside your files.</em>"
+msgstr "Trova una parola<br><em>dentro i tuoi file.</em>"
+
+#: index
+msgid "Instantly and offline.<br>On your phone, NAS and in the cloud."
+msgstr "All’istante e offline.<br>Sul telefono, sul NAS e nel cloud."
+
+#: index
+msgid ""
+"<strong class=\"story\">Like Everything or DocSearch on a computer – now in your pocket.</strong> Find In Files reads the folders you choose once, keeps their text in an index on your phone and then finds any word or phrase in an instant."
+msgstr ""
+"<strong class=\"story\">Come Everything o DocSearch sul computer – ora in tasca.</strong> Find In Files legge una volta le cartelle che scegli, conserva il loro testo in un indice sul telefono e poi trova qualsiasi parola o frase in un attimo."
+
+#: index
+msgid "No more opening ten PDFs to find the one with the invoice number."
+msgstr "Basta aprire dieci PDF per trovare quello con il numero di fattura."
+
+#: index
+msgid "Open Google Play"
+msgstr "Apri Google Play"
+
+#: index
+msgid "Watch the video"
+msgstr "Guarda il video"
+
+#: index (atribut / attribute)
+msgid "Play video"
+msgstr "Riproduci video"
+
+#: index
+msgid "Features"
+msgstr "Funzioni"
+
+#: index
+msgid "Search inside files"
+msgstr "Ricerca nel contenuto"
+
+#: index
+msgid "Words in PDF, Word, Excel and more, found in a flash."
+msgstr "Parole in PDF, Word, Excel e altro, trovate in un lampo."
+
+#: index
+msgid "Preview"
+msgstr "Anteprima"
+
+#: index
+msgid "Matches highlighted, Previous and Next at your thumb."
+msgstr "Risultati evidenziati, Precedente e Successivo sotto il pollice."
+
+#: index
+msgid "Smart search"
+msgstr "Ricerca intelligente"
+
+#: index
+msgid "Exact phrase, OR, exclusions and word forms."
+msgstr "Frase esatta, OR, esclusioni e forme delle parole."
+
+#: index
+msgid "Movies, music, photos"
+msgstr "Film, musica, foto"
+
+#: index
+msgid "By name, artist, album or description."
+msgstr "Per nome, artista, album o descrizione."
+
+#: index
+msgid "Text from photos"
+msgstr "Testo dalle foto"
+
+#: index
+msgid "Reads photos and scans – offline."
+msgstr "Legge foto e scansioni – offline."
+
+#: index
+msgid "Many formats"
+msgstr "Tanti formati"
+
+#: index
+msgid "Documents, spreadsheets, e-books, subtitles, ZIP."
+msgstr "Documenti, fogli di calcolo, e-book, sottotitoli, ZIP."
+
+#: index
+msgid "Your folders"
+msgstr "Le tue cartelle"
+
+#: index
+msgid "Phone storage and card – only where you choose."
+msgstr "Memoria del telefono e scheda – solo dove vuoi tu."
+
+#: index
+msgid "NAS and cloud"
+msgstr "NAS e cloud"
+
+#: index
+msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+
+#: index
+msgid "The index stays on your phone."
+msgstr "L’indice resta sul tuo telefono."
+
+#: index
+msgid "Free / Pro"
+msgstr "Free / Pro"
+
+#: index
+msgid "Free on your phone, Pro as a one-time purchase."
+msgstr "Gratis sul telefono, Pro con un acquisto unico."
+
+#: index
+msgid "One word, every file."
+msgstr "Una parola, tutti i file."
+
+#: index
+msgid ""
+"Type a word and Find In Files shows every file that contains it, with the matching line and the number of matches. Case and accents don’t matter, and results appear as you type – even across thousands of files. Sort by matches, name, date or size, and narrow the list by file type with one tap."
+msgstr ""
+"Scrivi una parola e Find In Files mostra ogni file che la contiene, con la riga corrispondente e il numero di occorrenze. Maiuscole e accenti non contano, e i risultati compaiono mentre scrivi – anche tra migliaia di file. Ordina per occorrenze, nome, data o dimensione e restringi l’elenco per tipo di file con un tocco."
+
+#: index
+msgid "Straight to the right line."
+msgstr "Dritto alla riga giusta."
+
+#: index
+msgid ""
+"Tap a result to open it in the built-in preview with every match highlighted. Previous and Next in the bottom bar take you from match to match, and you can change the search right in the preview. Need the text elsewhere? Select the lines around a match and copy or share them. The app icon opens the file in its usual app."
+msgstr ""
+"Tocca un risultato per aprirlo nell’anteprima integrata con tutte le occorrenze evidenziate. Precedente e Successivo nella barra in basso ti portano da un’occorrenza all’altra, e puoi cambiare la ricerca direttamente nell’anteprima. Ti serve il testo altrove? Seleziona le righe intorno a un’occorrenza e copiale o condividile. L’icona dell’app apre il file nella sua app abituale."
+
+#: index
+msgid "Say exactly what you mean."
+msgstr "Di’ esattamente cosa cerchi."
+
+#: index
+msgid ""
+"Put a phrase in “quotes” to find it word for word, write <strong>invoice | budget</strong> for either word and <strong>-word</strong> to leave files out. Search from the start of a word or anywhere inside it, and turn on word forms so that one search also finds other forms of the word in your language. You can also share text from any app to Find In Files to search for it."
+msgstr ""
+"Metti una frase tra “virgolette” per trovarla parola per parola, scrivi <strong>fattura | budget</strong> per una delle due parole e <strong>-parola</strong> per escludere file. Cerca dall’inizio della parola o in qualsiasi punto, e attiva le forme delle parole perché una ricerca trovi anche altre forme della parola nella tua lingua. Puoi anche condividere testo da qualsiasi app verso Find In Files per cercarlo."
+
+#: index
+msgid "Movies, music and photos"
+msgstr "Film, musica e foto"
+
+#: index
+msgid "Even files with no text inside."
+msgstr "Anche file senza testo."
+
+#: index
+msgid ""
+"Films, songs and pictures are found by name – music and video also by artist and album, photos by their description. The Files only mode searches just file and folder names, so that one song or film turns up in seconds."
+msgstr ""
+"Film, canzoni e immagini si trovano per nome – musica e video anche per artista e album, le foto per descrizione. La modalità Solo file cerca solo nei nomi di file e cartelle, così quella canzone o quel film salta fuori in pochi secondi."
+
+#: index
+msgid "Receipts and scans become searchable."
+msgstr "Scontrini e scansioni diventano ricercabili."
+
+#: index
+msgid ""
+"Turn on OCR and Find In Files reads the text in photos and scanned PDFs – receipts, tickets, notes on a whiteboard. Recognition runs on your phone with no internet, and the text goes into the index like any other."
+msgstr ""
+"Attiva l’OCR e Find In Files legge il testo di foto e PDF scansionati – scontrini, biglietti, appunti su una lavagna. Il riconoscimento avviene sul telefono senza internet, e il testo entra nell’indice come qualsiasi altro."
+
+#: index
+msgid "Almost anything with text in it."
+msgstr "Quasi tutto ciò che contiene testo."
+
+#: index
+msgid ""
+"Documents (PDF, DOCX, DOC, ODT, RTF, TXT), spreadsheets and presentations (XLSX, XLS, PPTX, PPT, ODS, ODP, CSV), e-books (EPUB, FB2), subtitles (SRT, VTT, ASS, SUB), web pages and ZIP archives. You choose which formats to search inside – everything else can still be found by name."
+msgstr ""
+"Documenti (PDF, DOCX, DOC, ODT, RTF, TXT), fogli di calcolo e presentazioni (XLSX, XLS, PPTX, PPT, ODS, ODP, CSV), e-book (EPUB, FB2), sottotitoli (SRT, VTT, ASS, SUB), pagine web e archivi ZIP. Scegli tu in quali formati cercare nel contenuto – tutto il resto si trova comunque per nome."
+
+#: index
+msgid "You decide where it looks."
+msgstr "Decidi tu dove cercare."
+
+#: index
+msgid ""
+"Pick the folders on your phone or memory card, or the whole storage, and leave out subfolders you don’t need. The index updates in the background with new files first, and files you edit are read again when you come back."
+msgstr ""
+"Scegli le cartelle del telefono o della scheda di memoria, o l’intera memoria, ed escludi le sottocartelle che non ti servono. L’indice si aggiorna in background, prima i file nuovi, e i file che modifichi vengono riletti al tuo ritorno."
+
+#: index
+msgid "Your home server in your pocket."
+msgstr "Il tuo server di casa in tasca."
+
+#: index
+msgid ""
+"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox or OneDrive, or pCloud, Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
+msgstr ""
+"Aggiungi il tuo NAS o server tramite Samba, WebDAV, SFTP o Nextcloud, collega Dropbox o OneDrive, oppure pCloud, Koofr e altri cloud tramite WebDAV. Cerca per nome del file o attiva la ricerca nel contenuto – il testo viene scaricato una volta durante l’indicizzazione (per impostazione predefinita solo via Wi-Fi). A casa l’app usa Samba, veloce; fuori casa automaticamente WebDAV."
+
+#: index
+msgid "Your files stay yours."
+msgstr "I tuoi file restano tuoi."
+
+#: index
+msgid ""
+"<strong class=\"story\">The index stays on your phone.</strong> No FiF account, no ads, no tracking. The app connects only to storage you add yourself, passwords are stored encrypted and cloud access is read-only."
+msgstr ""
+"<strong class=\"story\">L’indice resta sul tuo telefono.</strong> Nessun account FiF, nessuna pubblicità, nessun tracciamento. L’app si collega solo agli archivi che aggiungi tu, le password sono salvate cifrate e l’accesso al cloud è in sola lettura."
+
+#: index
+msgid "Privacy policy →"
+msgstr "Informativa sulla privacy →"
+
+#: index
+msgid "Start free, unlock everything once."
+msgstr "Inizia gratis, sblocca tutto una volta sola."
+
+#: index
+msgid ""
+"Find In Files is free to use on your phone. Pro is a one-time payment via Google Play, no subscription. Pro works on all your phones with the same Google account."
+msgstr ""
+"Find In Files è gratis sul tuo telefono. Pro è un pagamento unico tramite Google Play, nessun abbonamento. Pro funziona su tutti i tuoi telefoni con lo stesso account Google."
+
+#: index
+msgid "Free forever"
+msgstr "Gratis per sempre"
+
+#: index
+msgid "Search on your phone (internal storage and card)"
+msgstr "Ricerca sul telefono (memoria interna e scheda)"
+
+#: index
+msgid "Text search in PDF, TXT, Word, Excel, PowerPoint"
+msgstr "Ricerca nel testo di PDF, TXT, Word, Excel, PowerPoint"
+
+#: index
+msgid "Other files by name (movies, music, photos…)"
+msgstr "Altri file per nome (film, musica, foto…)"
+
+#: index
+msgid "All search results"
+msgstr "Tutti i risultati della ricerca"
+
+#: index
+msgid "5 opens a day in the Find In Files preview"
+msgstr "5 aperture al giorno nell'anteprima di Find In Files"
+
+#: index
+msgid "1 open a day in another app"
+msgstr "1 apertura al giorno in un'altra app"
+
+#: index
+msgid "Everything in Free, plus"
+msgstr "Tutto di Free, in più"
+
+#: index
+msgid "Unlimited preview and opening in other apps"
+msgstr "Anteprima e apertura in altre app senza limiti"
+
+#: index
+msgid "Text search in all formats (e-books, subtitles, ODT, RTF, HTML, ZIP…)"
+msgstr ""
+"Ricerca nel testo di tutti i formati (e-book, sottotitoli, ODT, RTF, HTML, ZIP…)"
+
+#: index
+msgid "Filtering results by file type"
+msgstr "Filtro dei risultati per tipo di file"
+
+#: index
+msgid ""
+"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, more clouds over WebDAV, including search inside files"
+msgstr ""
+"Archiviazione di rete e cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, altri cloud via WebDAV, con ricerca dentro i file"
+
+#: index
+msgid "Reading text from photos and scans (OCR)"
+msgstr "Lettura del testo da foto e scansioni (OCR)"
+
+#: index
+msgid ""
+"<span class=\"o1\">Stop looking for files.</span>Start finding what’s inside them."
+msgstr ""
+"<span class=\"o1\">Smetti di cercare file.</span>Inizia a trovare cosa c’è dentro."
+
+#: privacy
+msgid "Find In Files – Privacy Policy"
+msgstr "Find In Files – Informativa sulla privacy"
+
+#: privacy
+msgid "Privacy Policy"
+msgstr "Informativa sulla privacy"
+
+#: privacy terms
+msgid "Last updated: 24 December 2026"
+msgstr "Ultimo aggiornamento: 24 dicembre 2026"
+
+#: privacy
+msgid ""
+"Find In Files is a file search app. The developer receives no data from the app – none of your files, texts, search terms or credentials. The app has no accounts, no ads, no analytics and no tracking."
+msgstr ""
+"Find In Files è un’app per cercare nei file. Lo sviluppatore non riceve alcun dato dall’app – né i tuoi file, né testi, termini di ricerca o credenziali. L’app non ha account, pubblicità, analisi né tracciamento."
+
+#: privacy
+msgid "Files on your device"
+msgstr "File sul tuo dispositivo"
+
+#: privacy
+msgid ""
+"The app reads only the folders you choose. To search the whole storage it may ask for the “All files access” permission. Files are only read, never changed or sent anywhere."
+msgstr ""
+"L’app legge solo le cartelle che scegli. Per cercare in tutta la memoria può chiedere l’autorizzazione “Accesso a tutti i file”. I file vengono solo letti, mai modificati né inviati da nessuna parte."
+
+#: privacy
+msgid ""
+"The search index (text from your files) is stored only in the app's private storage on your device. Uninstalling the app deletes it."
+msgstr ""
+"L’indice di ricerca (il testo dei tuoi file) è salvato solo nella memoria privata dell’app sul tuo dispositivo. Disinstallando l’app viene eliminato."
+
+#: privacy
+msgid "Network storage (optional)"
+msgstr "Archivio di rete (facoltativo)"
+
+#: privacy
+msgid ""
+"The internet permission is used to connect to network storage you add yourself (your NAS or server over Samba, WebDAV or SFTP). The connection goes directly from your phone to your storage, not through any developer server."
+msgstr ""
+"L’autorizzazione internet serve per collegarsi all’archivio di rete che aggiungi tu (il tuo NAS o server tramite Samba, WebDAV o SFTP). La connessione va direttamente dal telefono al tuo archivio, non passa da alcun server dello sviluppatore."
+
+#: privacy
+msgid ""
+"From network storage the app reads the list of files (names, sizes, dates) and opens a file only when you ask for it. If you turn on “Search inside files” for a storage, files with text are also downloaded during indexing; only the extracted text is kept in the index on your device."
+msgstr ""
+"Dall’archivio di rete l’app legge l’elenco dei file (nomi, dimensioni, date) e apre un file solo quando lo chiedi. Se per un archivio attivi “Cerca nel contenuto dei file”, durante l’indicizzazione vengono scaricati anche i file con testo; nell’indice sul dispositivo resta solo il testo estratto."
+
+#: privacy
+msgid ""
+"The address, user name and password of your storage are stored only on your device; the password is encrypted using the Android Keystore. Removing the storage deletes them."
+msgstr ""
+"Indirizzo, nome utente e password del tuo archivio sono salvati solo sul tuo dispositivo; la password è cifrata con Android Keystore. Rimuovendo l’archivio vengono eliminati."
+
+#: privacy
+msgid "Cloud storage (optional)"
+msgstr "Archivio cloud (facoltativo)"
+
+#: privacy
+msgid ""
+"You can connect your own Dropbox or OneDrive account. You sign in on the provider's own page in your web browser; the app never sees your password."
+msgstr ""
+"Puoi collegare il tuo account Dropbox o OneDrive. Accedi sulla pagina del fornitore nel tuo browser; l’app non vede mai la tua password."
+
+#: privacy
+msgid ""
+"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox or Microsoft account settings."
+msgstr ""
+"L’app chiede solo l’accesso in lettura. Dopo l’accesso, il fornitore le dà una chiave di accesso (token), salvata solo sul tuo dispositivo e cifrata con Android Keystore. Rimuovendo l’archivio nell’app viene eliminata; puoi anche revocare l’accesso in qualsiasi momento nelle impostazioni del tuo account Dropbox o Microsoft."
+
+#: privacy
+msgid ""
+"The app communicates directly with Dropbox or Microsoft (Microsoft Graph), not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
+msgstr ""
+"L’app comunica direttamente con Dropbox o Microsoft (Microsoft Graph), senza passare da alcun server dello sviluppatore. Legge l’elenco dei file (nomi, dimensioni, date) per la ricerca per nome e scarica un file quando lo apri, o durante l’indicizzazione se attivi “Cerca nel contenuto dei file”."
+
+#: privacy
+msgid ""
+"Other clouds (for example pCloud, Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
+msgstr ""
+"Altri cloud (ad esempio pCloud, Yandex Disk o Koofr) si collegano tramite WebDAV e sono trattati come l’archivio di rete descritto sopra."
+
+#: privacy
+msgid ""
+"Use of these services is also governed by the provider's own privacy policy."
+msgstr ""
+"L’uso di questi servizi è regolato anche dall’informativa sulla privacy del rispettivo fornitore."
+
+#: privacy
+msgid "Text recognition (OCR)"
+msgstr "Riconoscimento del testo (OCR)"
+
+#: privacy
+msgid ""
+"OCR is off by default. If you turn it on, it uses the Google ML Kit library, which recognises text on your device. Neither images, their text nor any technical data are sent anywhere – the diagnostics reporting of this library is disabled in the app."
+msgstr ""
+"L’OCR è disattivato per impostazione predefinita. Se lo attivi, usa la libreria Google ML Kit, che riconosce il testo sul tuo dispositivo. Né le immagini, né il loro testo, né dati tecnici vengono inviati da nessuna parte – i rapporti diagnostici di questa libreria sono disattivati nell’app."
+
+#: privacy
+msgid "Purchases"
+msgstr "Acquisti"
+
+#: privacy
+msgid ""
+"Find In Files Pro is a one-time purchase handled by Google Play. The developer never sees your payment card details; the app only checks with Google Play whether Pro has been bought."
+msgstr ""
+"Find In Files Pro è un acquisto unico gestito da Google Play. Lo sviluppatore non vede mai i dati della tua carta; l’app verifica solo con Google Play se Pro è stato acquistato."
+
+#: privacy terms
+msgid "Contact"
+msgstr "Contatti"
+
+#: terms
+msgid "Find In Files – Terms of Use"
+msgstr "Find In Files – Termini di utilizzo"
+
+#: terms
+msgid "Terms of Use"
+msgstr "Termini di utilizzo"
+
+#: terms
+msgid ""
+"By installing or using Find In Files (“the app”) you agree to these terms."
+msgstr "Installando o usando Find In Files (“l’app”) accetti questi termini."
+
+#: terms
+msgid "The app"
+msgstr "L’app"
+
+#: terms
+msgid ""
+"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, WebDAV clouds). It only reads your files and never changes or deletes them."
+msgstr ""
+"L’app cerca nei file del tuo dispositivo e negli archivi che colleghi tu (NAS, server, Dropbox, OneDrive, cloud WebDAV). Legge soltanto i tuoi file e non li modifica né li elimina mai."
+
+#: terms
+msgid ""
+"The basic (Free) version is free of charge. Find In Files Pro is a one-time purchase through Google Play; Google Play's terms and refund policy apply to the purchase."
+msgstr ""
+"La versione base (Free) è gratuita. Find In Files Pro è un acquisto unico tramite Google Play; all’acquisto si applicano i termini e la politica di rimborso di Google Play."
+
+#: terms
+msgid "Your responsibility"
+msgstr "La tua responsabilità"
+
+#: terms
+msgid ""
+"Connect only storage and accounts you are allowed to use, and keep your device secure."
+msgstr ""
+"Collega solo archivi e account che hai il diritto di usare e proteggi il tuo dispositivo."
+
+#: terms
+msgid ""
+"Use of Dropbox, OneDrive and other services is also governed by their own terms."
+msgstr ""
+"L’uso di Dropbox, OneDrive e altri servizi è regolato anche dai loro termini."
+
+#: terms
+msgid "No warranty"
+msgstr "Nessuna garanzia"
+
+#: terms
+msgid ""
+"The app is provided “as is”, without any warranty. The developer is not liable for any damage or data loss arising from its use, to the extent permitted by law. Search results may be incomplete, for example when a file cannot be read."
+msgstr ""
+"L’app è fornita “così com’è”, senza alcuna garanzia. Nei limiti consentiti dalla legge, lo sviluppatore non è responsabile di danni o perdite di dati derivanti dal suo uso. I risultati della ricerca possono essere incompleti, ad esempio se un file non può essere letto."
+
+#: terms
+msgid ""
+"How the app handles data is described in the <a href=\"privacy.html\">privacy policy</a>."
+msgstr ""
+"Come l’app tratta i dati è descritto nell’<a href=\"privacy.html\">informativa sulla privacy</a>."
+
+#: terms
+msgid "Changes"
+msgstr "Modifiche"
+
+#: terms
+msgid ""
+"These terms may be updated with new versions of the app. The current version is always on this page."
+msgstr ""
+"Questi termini possono essere aggiornati con le nuove versioni dell’app. La versione in vigore è sempre su questa pagina."
+
+#: licenses
+msgid "Find In Files – Licenses"
+msgstr "Find In Files – Licenze"
+
+#: licenses
+msgid "Licenses and libraries"
+msgstr "Licenze e librerie"
+
+#: licenses
+msgid ""
+"Find In Files © 2026 Aleš Brunner. The app uses these third-party libraries:"
+msgstr ""
+"Find In Files © 2026 Aleš Brunner. L’app usa queste librerie di terze parti:"
+
+#: apps
+msgid "Find In Files – More apps"
+msgstr "Find In Files – Altre app"
+
+#: apps
+msgid "More apps by the author"
+msgstr "Altre app dell’autore"
+
+#: apps
+msgid "Other Android apps by Aleš Brunner."
+msgstr "Altre app per Android di Aleš Brunner."
+
+#: apps
+msgid ""
+"A swipe keyboard for Android with word prediction, gestures, offline dictation and 35 languages. No internet access, no tracking."
+msgstr ""
+"Una tastiera a scorrimento per Android con previsione delle parole, gesti, dettatura offline e 35 lingue. Senza accesso a internet, senza tracciamento."
+
+#: apps
+msgid "Visit the website →"
+msgstr "Visita il sito →"
+
+#: apps
+msgid ""
+"Smart food inventory: what is in your fridge, freezer and pantry, what expires soon and what to buy – shared with your whole household."
+msgstr ""
+"Gestione intelligente degli alimenti: cosa c’è in frigo, nel congelatore e in dispensa, cosa scade presto e cosa comprare – condiviso con tutta la famiglia."
+

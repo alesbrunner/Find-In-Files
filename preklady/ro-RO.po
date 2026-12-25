@@ -1,0 +1,553 @@
+# Překlad webu Find In Files – Română.  Translation of the Find In Files website – Română.
+#
+# msgid = anglický originál (celý odstavec / nadpis / tlačítko), msgstr = překlad.
+# msgid = English original (a whole paragraph / heading / button), msgstr = translation.
+#  • Značky jako <strong>, <em>, <br>, <a href="…">…</a>, <span …> musí v překladu zůstat (text uvnitř se překládá).
+#    Keep HTML tags such as <strong>, <br>, <a href="…">…</a>; translate the text inside them.
+#  • „#, fuzzy“ = nejisté, web to nepoužije (ukáže angličtinu), dokud řádek „#, fuzzy“ nesmažeš.
+#  • Upravovat jde v programu Poedit (zdarma) nebo v textovém editoru. Po nahrání do preklady/ se web sestaví sám.
+msgid ""
+msgstr ""
+"Language: ro-RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: index (atribut / attribute) privacy (atribut / attribute) terms (atribut / attribute) licenses (atribut / attribute) apps (atribut / attribute)
+msgid ""
+"Find In Files – search inside PDF, Word, Excel, e-books and subtitles on your phone, NAS and cloud."
+msgstr ""
+"Find In Files – caută în PDF, Word, Excel, cărți electronice și subtitrări pe telefon, NAS și în cloud."
+
+#: index (atribut / attribute) privacy (atribut / attribute) terms (atribut / attribute) licenses (atribut / attribute) apps (atribut / attribute)
+msgid "Light / dark mode"
+msgstr "Mod luminos / întunecat"
+
+#: index privacy terms licenses apps
+msgid "Home"
+msgstr "Acasă"
+
+#: index privacy terms licenses apps
+msgid "Privacy"
+msgstr "Confidențialitate"
+
+#: index privacy terms licenses apps
+msgid "Terms"
+msgstr "Termeni"
+
+#: index privacy terms licenses apps
+msgid "Licenses"
+msgstr "Licențe"
+
+#: index privacy terms licenses apps
+msgid "More apps"
+msgstr "Alte aplicații"
+
+#: index
+msgid "Find a word<br><em>inside your files.</em>"
+msgstr "Găsește un cuvânt<br><em>în fișierele tale.</em>"
+
+#: index
+msgid "Instantly and offline.<br>On your phone, NAS and in the cloud."
+msgstr "Instant și offline.<br>Pe telefon, pe NAS și în cloud."
+
+#: index
+msgid ""
+"<strong class=\"story\">Like Everything or DocSearch on a computer – now in your pocket.</strong> Find In Files reads the folders you choose once, keeps their text in an index on your phone and then finds any word or phrase in an instant."
+msgstr ""
+"<strong class=\"story\">Ca Everything sau DocSearch pe calculator – acum în buzunar.</strong> Find In Files citește o singură dată folderele pe care le alegi, le păstrează textul într-un index pe telefon și apoi găsește orice cuvânt sau expresie într-o clipă."
+
+#: index
+msgid "No more opening ten PDFs to find the one with the invoice number."
+msgstr ""
+"Gata cu deschisul a zece PDF-uri ca să-l găsești pe cel cu numărul facturii."
+
+#: index
+msgid "Open Google Play"
+msgstr "Deschide Google Play"
+
+#: index
+msgid "Watch the video"
+msgstr "Vezi videoclipul"
+
+#: index (atribut / attribute)
+msgid "Play video"
+msgstr "Redă videoclipul"
+
+#: index
+msgid "Features"
+msgstr "Funcții"
+
+#: index
+msgid "Search inside files"
+msgstr "Căutare în conținut"
+
+#: index
+msgid "Words in PDF, Word, Excel and more, found in a flash."
+msgstr "Cuvinte în PDF, Word, Excel și altele, găsite cât ai clipi."
+
+#: index
+msgid "Preview"
+msgstr "Previzualizare"
+
+#: index
+msgid "Matches highlighted, Previous and Next at your thumb."
+msgstr "Potriviri evidențiate, Anterior și Următor sub deget."
+
+#: index
+msgid "Smart search"
+msgstr "Căutare inteligentă"
+
+#: index
+msgid "Exact phrase, OR, exclusions and word forms."
+msgstr "Expresie exactă, SAU, excluderi și forme ale cuvintelor."
+
+#: index
+msgid "Movies, music, photos"
+msgstr "Filme, muzică, poze"
+
+#: index
+msgid "By name, artist, album or description."
+msgstr "După nume, artist, album sau descriere."
+
+#: index
+msgid "Text from photos"
+msgstr "Text din poze"
+
+#: index
+msgid "Reads photos and scans – offline."
+msgstr "Citește poze și scanări – offline."
+
+#: index
+msgid "Many formats"
+msgstr "Multe formate"
+
+#: index
+msgid "Documents, spreadsheets, e-books, subtitles, ZIP."
+msgstr "Documente, foi de calcul, cărți, subtitrări, ZIP."
+
+#: index
+msgid "Your folders"
+msgstr "Folderele tale"
+
+#: index
+msgid "Phone storage and card – only where you choose."
+msgstr "Memoria telefonului și cardul – doar unde vrei tu."
+
+#: index
+msgid "NAS and cloud"
+msgstr "NAS și cloud"
+
+#: index
+msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+
+#: index
+msgid "The index stays on your phone."
+msgstr "Indexul rămâne pe telefonul tău."
+
+#: index
+msgid "Free / Pro"
+msgstr "Free / Pro"
+
+#: index
+msgid "Free on your phone, Pro as a one-time purchase."
+msgstr "Gratuit pe telefon, Pro ca achiziție unică."
+
+#: index
+msgid "One word, every file."
+msgstr "Un cuvânt, toate fișierele."
+
+#: index
+msgid ""
+"Type a word and Find In Files shows every file that contains it, with the matching line and the number of matches. Case and accents don’t matter, and results appear as you type – even across thousands of files. Sort by matches, name, date or size, and narrow the list by file type with one tap."
+msgstr ""
+"Scrie un cuvânt și Find In Files îți arată fiecare fișier care îl conține, cu rândul potrivit și numărul de potriviri. Majusculele și diacriticele nu contează, iar rezultatele apar în timp ce scrii – chiar și printre mii de fișiere. Sortează după potriviri, nume, dată sau mărime și restrânge lista după tipul de fișier cu o atingere."
+
+#: index
+msgid "Straight to the right line."
+msgstr "Direct la rândul potrivit."
+
+#: index
+msgid ""
+"Tap a result to open it in the built-in preview with every match highlighted. Previous and Next in the bottom bar take you from match to match, and you can change the search right in the preview. Need the text elsewhere? Select the lines around a match and copy or share them. The app icon opens the file in its usual app."
+msgstr ""
+"Atinge un rezultat ca să-l deschizi în previzualizarea integrată, cu toate potrivirile evidențiate. Anterior și Următor din bara de jos te duc de la o potrivire la alta, iar căutarea o poți schimba direct în previzualizare. Ai nevoie de text în altă parte? Selectează rândurile din jurul unei potriviri și copiază-le sau trimite-le. Pictograma aplicației deschide fișierul în aplicația lui obișnuită."
+
+#: index
+msgid "Say exactly what you mean."
+msgstr "Spune exact ce cauți."
+
+#: index
+msgid ""
+"Put a phrase in “quotes” to find it word for word, write <strong>invoice | budget</strong> for either word and <strong>-word</strong> to leave files out. Search from the start of a word or anywhere inside it, and turn on word forms so that one search also finds other forms of the word in your language. You can also share text from any app to Find In Files to search for it."
+msgstr ""
+"Pune o expresie între „ghilimele” ca s-o găsești cuvânt cu cuvânt, scrie <strong>factură | buget</strong> pentru oricare dintre cuvinte și <strong>-cuvânt</strong> ca să excluzi fișiere. Caută de la începutul cuvântului sau oriunde în el și activează formele cuvintelor, ca o căutare să găsească și alte forme ale cuvântului în limba ta. Poți și să partajezi text din orice aplicație către Find In Files ca să-l cauți."
+
+#: index
+msgid "Movies, music and photos"
+msgstr "Filme, muzică și poze"
+
+#: index
+msgid "Even files with no text inside."
+msgstr "Chiar și fișiere fără text."
+
+#: index
+msgid ""
+"Films, songs and pictures are found by name – music and video also by artist and album, photos by their description. The Files only mode searches just file and folder names, so that one song or film turns up in seconds."
+msgstr ""
+"Filmele, melodiile și imaginile se găsesc după nume – muzica și video și după artist și album, pozele după descriere. Modul Doar fișiere caută doar în numele fișierelor și folderelor, așa că acea melodie sau acel film apare în câteva secunde."
+
+#: index
+msgid "Receipts and scans become searchable."
+msgstr "Bonurile și scanările devin căutabile."
+
+#: index
+msgid ""
+"Turn on OCR and Find In Files reads the text in photos and scanned PDFs – receipts, tickets, notes on a whiteboard. Recognition runs on your phone with no internet, and the text goes into the index like any other."
+msgstr ""
+"Activează OCR și Find In Files citește textul din poze și din PDF-uri scanate – bonuri, bilete, notițe de pe o tablă. Recunoașterea se face pe telefon, fără internet, iar textul intră în index ca oricare altul."
+
+#: index
+msgid "Almost anything with text in it."
+msgstr "Aproape orice conține text."
+
+#: index
+msgid ""
+"Documents (PDF, DOCX, DOC, ODT, RTF, TXT), spreadsheets and presentations (XLSX, XLS, PPTX, PPT, ODS, ODP, CSV), e-books (EPUB, FB2), subtitles (SRT, VTT, ASS, SUB), web pages and ZIP archives. You choose which formats to search inside – everything else can still be found by name."
+msgstr ""
+"Documente (PDF, DOCX, DOC, ODT, RTF, TXT), foi de calcul și prezentări (XLSX, XLS, PPTX, PPT, ODS, ODP, CSV), cărți electronice (EPUB, FB2), subtitrări (SRT, VTT, ASS, SUB), pagini web și arhive ZIP. Tu alegi în ce formate se caută în conținut – tot restul se poate găsi oricum după nume."
+
+#: index
+msgid "You decide where it looks."
+msgstr "Tu decizi unde caută."
+
+#: index
+msgid ""
+"Pick the folders on your phone or memory card, or the whole storage, and leave out subfolders you don’t need. The index updates in the background with new files first, and files you edit are read again when you come back."
+msgstr ""
+"Alege folderele de pe telefon sau de pe cardul de memorie, ori toată memoria, și exclude subfolderele de care nu ai nevoie. Indexul se actualizează în fundal, întâi fișierele noi, iar fișierele pe care le editezi sunt citite din nou când revii."
+
+#: index
+msgid "Your home server in your pocket."
+msgstr "Serverul de acasă în buzunar."
+
+#: index
+msgid ""
+"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox or OneDrive, or pCloud, Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
+msgstr ""
+"Adaugă NAS-ul sau serverul prin Samba, WebDAV, SFTP sau Nextcloud, conectează Dropbox sau OneDrive, ori pCloud, Koofr și alte clouduri prin WebDAV. Caută după numele fișierului sau activează căutarea în fișiere – textul se descarcă o singură dată la indexare (implicit doar prin Wi-Fi). Acasă aplicația folosește Samba, care e rapid, iar în afara casei automat WebDAV."
+
+#: index
+msgid "Your files stay yours."
+msgstr "Fișierele tale rămân ale tale."
+
+#: index
+msgid ""
+"<strong class=\"story\">The index stays on your phone.</strong> No FiF account, no ads, no tracking. The app connects only to storage you add yourself, passwords are stored encrypted and cloud access is read-only."
+msgstr ""
+"<strong class=\"story\">Indexul rămâne pe telefonul tău.</strong> Fără cont FiF, fără reclame, fără urmărire. Aplicația se conectează doar la spațiile de stocare pe care le adaugi tu, parolele sunt păstrate criptat, iar accesul la cloud este doar pentru citire."
+
+#: index
+msgid "Privacy policy →"
+msgstr "Politica de confidențialitate →"
+
+#: index
+msgid "Start free, unlock everything once."
+msgstr "Începe gratuit, deblochează tot o singură dată."
+
+#: index
+msgid ""
+"Find In Files is free to use on your phone. Pro is a one-time payment via Google Play, no subscription. Pro works on all your phones with the same Google account."
+msgstr ""
+"Find In Files este gratuit pe telefonul tău. Pro este o plată unică prin Google Play, fără abonament. Pro funcționează pe toate telefoanele tale cu același cont Google."
+
+#: index
+msgid "Free forever"
+msgstr "Gratuit pentru totdeauna"
+
+#: index
+msgid "Search on your phone (internal storage and card)"
+msgstr "Căutare pe telefon (stocare internă și card)"
+
+#: index
+msgid "Text search in PDF, TXT, Word, Excel, PowerPoint"
+msgstr "Căutare în textul PDF, TXT, Word, Excel, PowerPoint"
+
+#: index
+msgid "Other files by name (movies, music, photos…)"
+msgstr "Alte fișiere după nume (filme, muzică, fotografii…)"
+
+#: index
+msgid "All search results"
+msgstr "Toate rezultatele căutării"
+
+#: index
+msgid "5 opens a day in the Find In Files preview"
+msgstr "5 deschideri pe zi în previzualizarea Find In Files"
+
+#: index
+msgid "1 open a day in another app"
+msgstr "1 deschidere pe zi în altă aplicație"
+
+#: index
+msgid "Everything in Free, plus"
+msgstr "Tot din Free, plus"
+
+#: index
+msgid "Unlimited preview and opening in other apps"
+msgstr "Previzualizare și deschidere nelimitată în alte aplicații"
+
+#: index
+msgid "Text search in all formats (e-books, subtitles, ODT, RTF, HTML, ZIP…)"
+msgstr ""
+"Căutare în textul tuturor formatelor (cărți electronice, subtitrări, ODT, RTF, HTML, ZIP…)"
+
+#: index
+msgid "Filtering results by file type"
+msgstr "Filtrarea rezultatelor după tipul fișierului"
+
+#: index
+msgid ""
+"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, more clouds over WebDAV, including search inside files"
+msgstr ""
+"Stocare în rețea și cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, alte cloud-uri prin WebDAV, inclusiv căutare în fișiere"
+
+#: index
+msgid "Reading text from photos and scans (OCR)"
+msgstr "Citirea textului din fotografii și scanări (OCR)"
+
+#: index
+msgid ""
+"<span class=\"o1\">Stop looking for files.</span>Start finding what’s inside them."
+msgstr ""
+"<span class=\"o1\">Nu mai căuta fișiere.</span>Începe să găsești ce e în ele."
+
+#: privacy
+msgid "Find In Files – Privacy Policy"
+msgstr "Find In Files – Politica de confidențialitate"
+
+#: privacy
+msgid "Privacy Policy"
+msgstr "Politica de confidențialitate"
+
+#: privacy terms
+msgid "Last updated: 24 December 2026"
+msgstr "Ultima actualizare: 24 decembrie 2026"
+
+#: privacy
+msgid ""
+"Find In Files is a file search app. The developer receives no data from the app – none of your files, texts, search terms or credentials. The app has no accounts, no ads, no analytics and no tracking."
+msgstr ""
+"Find In Files este o aplicație de căutare în fișiere. Dezvoltatorul nu primește nicio dată de la aplicație – niciun fișier, text, termen căutat sau date de autentificare ale tale. Aplicația nu are conturi, reclame, analiză sau urmărire."
+
+#: privacy
+msgid "Files on your device"
+msgstr "Fișiere pe dispozitivul tău"
+
+#: privacy
+msgid ""
+"The app reads only the folders you choose. To search the whole storage it may ask for the “All files access” permission. Files are only read, never changed or sent anywhere."
+msgstr ""
+"Aplicația citește doar folderele pe care le alegi. Pentru a căuta în toată memoria poate cere permisiunea „Acces la toate fișierele”. Fișierele sunt doar citite, niciodată modificate sau trimise undeva."
+
+#: privacy
+msgid ""
+"The search index (text from your files) is stored only in the app's private storage on your device. Uninstalling the app deletes it."
+msgstr ""
+"Indexul de căutare (textul din fișierele tale) este păstrat doar în spațiul privat al aplicației pe dispozitivul tău. Dezinstalarea aplicației îl șterge."
+
+#: privacy
+msgid "Network storage (optional)"
+msgstr "Stocare în rețea (opțional)"
+
+#: privacy
+msgid ""
+"The internet permission is used to connect to network storage you add yourself (your NAS or server over Samba, WebDAV or SFTP). The connection goes directly from your phone to your storage, not through any developer server."
+msgstr ""
+"Permisiunea de internet este folosită pentru conectarea la stocarea în rețea pe care o adaugi tu (NAS-ul sau serverul tău prin Samba, WebDAV sau SFTP). Conexiunea merge direct de pe telefon la stocarea ta, nu prin vreun server al dezvoltatorului."
+
+#: privacy
+msgid ""
+"From network storage the app reads the list of files (names, sizes, dates) and opens a file only when you ask for it. If you turn on “Search inside files” for a storage, files with text are also downloaded during indexing; only the extracted text is kept in the index on your device."
+msgstr ""
+"Din stocarea în rețea, aplicația citește lista de fișiere (nume, mărimi, date) și deschide un fișier doar când ceri tu. Dacă activezi „Caută în conținutul fișierelor” pentru o stocare, fișierele cu text se descarcă și la indexare; în indexul de pe dispozitiv rămâne doar textul extras."
+
+#: privacy
+msgid ""
+"The address, user name and password of your storage are stored only on your device; the password is encrypted using the Android Keystore. Removing the storage deletes them."
+msgstr ""
+"Adresa, numele de utilizator și parola stocării tale sunt păstrate doar pe dispozitivul tău; parola este criptată cu Android Keystore. Eliminarea stocării le șterge."
+
+#: privacy
+msgid "Cloud storage (optional)"
+msgstr "Stocare în cloud (opțional)"
+
+#: privacy
+msgid ""
+"You can connect your own Dropbox or OneDrive account. You sign in on the provider's own page in your web browser; the app never sees your password."
+msgstr ""
+"Îți poți conecta propriul cont Dropbox sau OneDrive. Te autentifici pe pagina furnizorului, în browser; aplicația nu îți vede niciodată parola."
+
+#: privacy
+msgid ""
+"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox or Microsoft account settings."
+msgstr ""
+"Aplicația cere doar acces de citire. După autentificare, furnizorul îi dă o cheie de acces (token), păstrată doar pe dispozitivul tău și criptată cu Android Keystore. Eliminarea stocării din aplicație o șterge; poți și revoca oricând accesul din setările contului Dropbox sau Microsoft."
+
+#: privacy
+msgid ""
+"The app communicates directly with Dropbox or Microsoft (Microsoft Graph), not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
+msgstr ""
+"Aplicația comunică direct cu Dropbox sau Microsoft (Microsoft Graph), nu prin vreun server al dezvoltatorului. Citește lista de fișiere (nume, mărimi, date) pentru căutarea după nume și descarcă un fișier când îl deschizi sau la indexare, dacă activezi „Caută în conținutul fișierelor”."
+
+#: privacy
+msgid ""
+"Other clouds (for example pCloud, Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
+msgstr ""
+"Alte clouduri (de exemplu pCloud, Yandex Disk sau Koofr) se conectează prin WebDAV și sunt tratate ca stocarea în rețea de mai sus."
+
+#: privacy
+msgid ""
+"Use of these services is also governed by the provider's own privacy policy."
+msgstr ""
+"Utilizarea acestor servicii este guvernată și de politica de confidențialitate a fiecărui furnizor."
+
+#: privacy
+msgid "Text recognition (OCR)"
+msgstr "Recunoașterea textului (OCR)"
+
+#: privacy
+msgid ""
+"OCR is off by default. If you turn it on, it uses the Google ML Kit library, which recognises text on your device. Neither images, their text nor any technical data are sent anywhere – the diagnostics reporting of this library is disabled in the app."
+msgstr ""
+"OCR este dezactivat implicit. Dacă îl activezi, folosește biblioteca Google ML Kit, care recunoaște textul pe dispozitivul tău. Nici imaginile, nici textul lor, nici date tehnice nu sunt trimise nicăieri – raportarea diagnosticelor acestei biblioteci este dezactivată în aplicație."
+
+#: privacy
+msgid "Purchases"
+msgstr "Achiziții"
+
+#: privacy
+msgid ""
+"Find In Files Pro is a one-time purchase handled by Google Play. The developer never sees your payment card details; the app only checks with Google Play whether Pro has been bought."
+msgstr ""
+"Find In Files Pro este o achiziție unică gestionată de Google Play. Dezvoltatorul nu vede niciodată datele cardului tău; aplicația verifică doar la Google Play dacă Pro a fost cumpărat."
+
+#: privacy terms
+msgid "Contact"
+msgstr "Contact"
+
+#: terms
+msgid "Find In Files – Terms of Use"
+msgstr "Find In Files – Termeni de utilizare"
+
+#: terms
+msgid "Terms of Use"
+msgstr "Termeni de utilizare"
+
+#: terms
+msgid ""
+"By installing or using Find In Files (“the app”) you agree to these terms."
+msgstr ""
+"Prin instalarea sau utilizarea Find In Files („aplicația”) accepți acești termeni."
+
+#: terms
+msgid "The app"
+msgstr "Aplicația"
+
+#: terms
+msgid ""
+"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, WebDAV clouds). It only reads your files and never changes or deletes them."
+msgstr ""
+"Aplicația caută fișiere pe dispozitivul tău și în stocările pe care le conectezi tu (NAS, server, Dropbox, OneDrive, clouduri WebDAV). Doar îți citește fișierele și nu le modifică și nu le șterge niciodată."
+
+#: terms
+msgid ""
+"The basic (Free) version is free of charge. Find In Files Pro is a one-time purchase through Google Play; Google Play's terms and refund policy apply to the purchase."
+msgstr ""
+"Versiunea de bază (Free) este gratuită. Find In Files Pro este o achiziție unică prin Google Play; achiziției i se aplică termenii și politica de rambursare Google Play."
+
+#: terms
+msgid "Your responsibility"
+msgstr "Responsabilitatea ta"
+
+#: terms
+msgid ""
+"Connect only storage and accounts you are allowed to use, and keep your device secure."
+msgstr ""
+"Conectează doar stocări și conturi pe care ai dreptul să le folosești și ține-ți dispozitivul în siguranță."
+
+#: terms
+msgid ""
+"Use of Dropbox, OneDrive and other services is also governed by their own terms."
+msgstr ""
+"Utilizarea Dropbox, OneDrive și a altor servicii este guvernată și de propriii lor termeni."
+
+#: terms
+msgid "No warranty"
+msgstr "Fără garanție"
+
+#: terms
+msgid ""
+"The app is provided “as is”, without any warranty. The developer is not liable for any damage or data loss arising from its use, to the extent permitted by law. Search results may be incomplete, for example when a file cannot be read."
+msgstr ""
+"Aplicația este oferită „ca atare”, fără nicio garanție. În limitele permise de lege, dezvoltatorul nu răspunde pentru daune sau pierderi de date rezultate din utilizarea ei. Rezultatele căutării pot fi incomplete, de exemplu când un fișier nu poate fi citit."
+
+#: terms
+msgid ""
+"How the app handles data is described in the <a href=\"privacy.html\">privacy policy</a>."
+msgstr ""
+"Modul în care aplicația tratează datele este descris în <a href=\"privacy.html\">politica de confidențialitate</a>."
+
+#: terms
+msgid "Changes"
+msgstr "Modificări"
+
+#: terms
+msgid ""
+"These terms may be updated with new versions of the app. The current version is always on this page."
+msgstr ""
+"Acești termeni pot fi actualizați odată cu noile versiuni ale aplicației. Versiunea în vigoare este mereu pe această pagină."
+
+#: licenses
+msgid "Find In Files – Licenses"
+msgstr "Find In Files – Licențe"
+
+#: licenses
+msgid "Licenses and libraries"
+msgstr "Licențe și biblioteci"
+
+#: licenses
+msgid ""
+"Find In Files © 2026 Aleš Brunner. The app uses these third-party libraries:"
+msgstr ""
+"Find In Files © 2026 Aleš Brunner. Aplicația folosește aceste biblioteci terțe:"
+
+#: apps
+msgid "Find In Files – More apps"
+msgstr "Find In Files – Alte aplicații"
+
+#: apps
+msgid "More apps by the author"
+msgstr "Alte aplicații ale autorului"
+
+#: apps
+msgid "Other Android apps by Aleš Brunner."
+msgstr "Alte aplicații Android de Aleš Brunner."
+
+#: apps
+msgid ""
+"A swipe keyboard for Android with word prediction, gestures, offline dictation and 35 languages. No internet access, no tracking."
+msgstr ""
+"O tastatură cu glisare pentru Android, cu predicția cuvintelor, gesturi, dictare offline și 35 de limbi. Fără acces la internet, fără urmărire."
+
+#: apps
+msgid "Visit the website →"
+msgstr "Vizitează site-ul →"
+
+#: apps
+msgid ""
+"Smart food inventory: what is in your fridge, freezer and pantry, what expires soon and what to buy – shared with your whole household."
+msgstr ""
+"Gestionarea inteligentă a alimentelor: ce ai în frigider, congelator și cămară, ce expiră curând și ce trebuie cumpărat – împărțit cu toată familia."
+

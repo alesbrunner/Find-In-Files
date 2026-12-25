@@ -2,9 +2,20 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Find In Files</title>
 <script>
-(function(){var M={cs:"cs-CZ",sk:"cs-CZ",en:"en-US"},l="en-US";try{var s=localStorage.getItem("lang");if(M[s])l=M[s];else{var a=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];for(var i=0;i<a.length;i++){var c=(a[i]||"").toLowerCase().split("-")[0];if(M[c]){l=M[c];break}}}}catch(e){}location.replace(l+"/")})();
+(function(){var L=["en-US", "cs-CZ", "da-DK", "de-DE", "es-ES", "fi-FI", "fr-FR", "hu-HU", "id-ID", "it-IT", "nb-NO", "nl-NL", "pl-PL", "pt-BR", "ro-RO", "ru-RU", "sk-SK", "sv-SE", "tr-TR", "uk-UA"],l="en-US";function f(c){if(!c)return null;c=c.replace("_","-");for(var i=0;i<L.length;i++)if(L[i].toLowerCase()===c.toLowerCase())return L[i];var b=c.toLowerCase().split("-")[0];if(b==="no"||b==="nn")b="nb";if(b==="in")b="id";if(b==="fil")b="tl";for(var j=0;j<L.length;j++)if(L[j].split("-")[0]===b)return L[j];return null}try{var s=f(localStorage.getItem("lang"));if(s)l=s;else{var a=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""];for(var i=0;i<a.length;i++){var c=f(a[i]);if(c){l=c;break}}}}catch(e){}location.replace(l+"/")})();
 </script>
 <noscript><meta http-equiv="refresh" content="0; url=en-US/"></noscript>
-<link rel="stylesheet" href="style.css">
-</head><body><main class="pick"><h1>Find In Files</h1><p class="muted">Vyberte jazyk · Choose language</p>
-<p><a class="btn" href="cs-CZ/">Čeština</a> <a class="btn" href="en-US/">English</a></p></main></body></html>
+<style>
+html,body{margin:0;height:100%;background:#131117;color:#ECE9F0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px;box-sizing:border-box;text-align:center}
+h1{margin:0;font-size:28px;font-weight:700}
+p{margin:0;color:#A7A0B0}
+.b{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;max-width:900px}
+a{display:inline-block;min-width:140px;padding:12px 20px;border:1px solid rgba(255,255,255,.25);border-radius:12px;background:#25212B;color:#fff;text-decoration:none;font-size:16px}
+a:hover{border-color:#CE93D8}
+</style></head>
+<body><main>
+<h1>Find In Files</h1>
+<p>Vyberte jazyk · Choose language</p>
+<div class="b"><a href="id-ID/" onclick="try{localStorage.setItem('lang','id-ID')}catch(e){}">Bahasa Indonesia</a><a href="da-DK/" onclick="try{localStorage.setItem('lang','da-DK')}catch(e){}">Dansk</a><a href="de-DE/" onclick="try{localStorage.setItem('lang','de-DE')}catch(e){}">Deutsch</a><a href="en-US/" onclick="try{localStorage.setItem('lang','en-US')}catch(e){}">English</a><a href="es-ES/" onclick="try{localStorage.setItem('lang','es-ES')}catch(e){}">Español</a><a href="fr-FR/" onclick="try{localStorage.setItem('lang','fr-FR')}catch(e){}">Français</a><a href="it-IT/" onclick="try{localStorage.setItem('lang','it-IT')}catch(e){}">Italiano</a><a href="hu-HU/" onclick="try{localStorage.setItem('lang','hu-HU')}catch(e){}">Magyar</a><a href="nl-NL/" onclick="try{localStorage.setItem('lang','nl-NL')}catch(e){}">Nederlands</a><a href="nb-NO/" onclick="try{localStorage.setItem('lang','nb-NO')}catch(e){}">Norsk</a><a href="pl-PL/" onclick="try{localStorage.setItem('lang','pl-PL')}catch(e){}">Polski</a><a href="pt-BR/" onclick="try{localStorage.setItem('lang','pt-BR')}catch(e){}">Português</a><a href="ro-RO/" onclick="try{localStorage.setItem('lang','ro-RO')}catch(e){}">Română</a><a href="sk-SK/" onclick="try{localStorage.setItem('lang','sk-SK')}catch(e){}">Slovenčina</a><a href="fi-FI/" onclick="try{localStorage.setItem('lang','fi-FI')}catch(e){}">Suomi</a><a href="sv-SE/" onclick="try{localStorage.setItem('lang','sv-SE')}catch(e){}">Svenska</a><a href="tr-TR/" onclick="try{localStorage.setItem('lang','tr-TR')}catch(e){}">Türkçe</a><a href="cs-CZ/" onclick="try{localStorage.setItem('lang','cs-CZ')}catch(e){}">Čeština</a><a href="ru-RU/" onclick="try{localStorage.setItem('lang','ru-RU')}catch(e){}">Русский</a><a href="uk-UA/" onclick="try{localStorage.setItem('lang','uk-UA')}catch(e){}">Українська</a></div>
+</main></body></html>

@@ -283,12 +283,8 @@ msgid "All search results"
 msgstr "Tüm arama sonuçları"
 
 #: index
-msgid "5 opens a day in the Find In Files preview"
-msgstr "Find In Files önizlemesinde günde 5 açma"
-
-#: index
-msgid "1 open a day in another app"
-msgstr "Başka uygulamada günde 1 açma"
+msgid "3 file opens a day (preview or another app)"
+msgstr "Günde 3 dosya açma (önizleme veya başka uygulama)"
 
 #: index
 msgid "Everything in Free, plus"

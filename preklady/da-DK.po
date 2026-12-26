@@ -282,12 +282,8 @@ msgid "All search results"
 msgstr "Alle søgeresultater"
 
 #: index
-msgid "5 opens a day in the Find In Files preview"
-msgstr "5 åbninger om dagen i Find In Files-eksemplet"
-
-#: index
-msgid "1 open a day in another app"
-msgstr "1 åbning om dagen i en anden app"
+msgid "3 file opens a day (preview or another app)"
+msgstr "3 filåbninger om dagen (forhåndsvisning eller anden app)"
 
 #: index
 msgid "Everything in Free, plus"

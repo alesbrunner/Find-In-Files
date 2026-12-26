@@ -282,12 +282,8 @@ msgid "All search results"
 msgstr "Kaikki hakutulokset"
 
 #: index
-msgid "5 opens a day in the Find In Files preview"
-msgstr "5 avausta päivässä Find In Filesin esikatselussa"
-
-#: index
-msgid "1 open a day in another app"
-msgstr "1 avaus päivässä toisessa sovelluksessa"
+msgid "3 file opens a day (preview or another app)"
+msgstr "3 tiedoston avausta päivässä (esikatselu tai muu sovellus)"
 
 #: index
 msgid "Everything in Free, plus"

@@ -283,12 +283,8 @@ msgid "All search results"
 msgstr "Az összes keresési eredmény"
 
 #: index
-msgid "5 opens a day in the Find In Files preview"
-msgstr "Napi 5 megnyitás a Find In Files előnézetében"
-
-#: index
-msgid "1 open a day in another app"
-msgstr "Napi 1 megnyitás másik alkalmazásban"
+msgid "3 file opens a day (preview or another app)"
+msgstr "Napi 3 fájlmegnyitás (előnézet vagy más alkalmazás)"
 
 #: index
 msgid "Everything in Free, plus"

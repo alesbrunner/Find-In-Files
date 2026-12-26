@@ -283,12 +283,8 @@ msgid "All search results"
 msgstr "Semua hasil pencarian"
 
 #: index
-msgid "5 opens a day in the Find In Files preview"
-msgstr "5 kali buka per hari di pratinjau Find In Files"
-
-#: index
-msgid "1 open a day in another app"
-msgstr "1 kali buka per hari di aplikasi lain"
+msgid "3 file opens a day (preview or another app)"
+msgstr "3 kali buka file per hari (pratinjau atau aplikasi lain)"
 
 #: index
 msgid "Everything in Free, plus"

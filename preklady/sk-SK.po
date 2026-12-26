@@ -282,12 +282,8 @@ msgid "All search results"
 msgstr "Všetky výsledky hľadania"
 
 #: index
-msgid "5 opens a day in the Find In Files preview"
-msgstr "5× denne otvorenie v náhľade Find In Files"
-
-#: index
-msgid "1 open a day in another app"
-msgstr "1× denne otvorenie v inej aplikácii"
+msgid "3 file opens a day (preview or another app)"
+msgstr "3× denne otvorenie súboru (náhľad alebo iná aplikácia)"
 
 #: index
 msgid "Everything in Free, plus"

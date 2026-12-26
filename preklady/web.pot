@@ -270,11 +270,7 @@ msgid "All search results"
 msgstr ""
 
 #: index
-msgid "5 opens a day in the Find In Files preview"
-msgstr ""
-
-#: index
-msgid "1 open a day in another app"
+msgid "3 file opens a day (preview or another app)"
 msgstr ""
 
 #: index
@@ -408,11 +404,6 @@ msgstr ""
 msgid "Contact"
 msgstr ""
 
-#: privacy terms
-msgid ""
-"Aleš Brunner, <a href=\"mailto:findinfiles.app@gmail.com\">findinfiles.app@gmail.com</a>"
-msgstr ""
-
 #: terms
 msgid "Find In Files – Terms of Use"
 msgstr ""
@@ -488,46 +479,6 @@ msgstr ""
 #: licenses
 msgid ""
 "Find In Files © 2026 Aleš Brunner. The app uses these third-party libraries:"
-msgstr ""
-
-#: licenses
-msgid ""
-"<a href=\"https://developer.android.com/jetpack/androidx\">AndroidX, Material Components</a> – Apache License 2.0"
-msgstr ""
-
-#: licenses
-msgid ""
-"<a href=\"https://github.com/Kotlin/kotlinx.coroutines\">Kotlin, kotlinx.coroutines</a> – Apache License 2.0"
-msgstr ""
-
-#: licenses
-msgid ""
-"<a href=\"https://github.com/TomRoush/PdfBox-Android\">PdfBox-Android</a> – Apache License 2.0"
-msgstr ""
-
-#: licenses
-msgid ""
-"<a href=\"https://developers.google.com/ml-kit/terms\">Google ML Kit Text Recognition</a> – ML Kit Terms of Service"
-msgstr ""
-
-#: licenses
-msgid ""
-"<a href=\"https://github.com/hierynomus/smbj\">SMBJ</a> – Apache License 2.0"
-msgstr ""
-
-#: licenses
-msgid ""
-"<a href=\"https://github.com/square/okhttp\">OkHttp</a> – Apache License 2.0"
-msgstr ""
-
-#: licenses
-msgid ""
-"<a href=\"https://github.com/mwiede/jsch\">JSch (mwiede)</a> – BSD-style License"
-msgstr ""
-
-#: licenses
-msgid ""
-"<a href=\"https://www.bouncycastle.org/licence.html\">Bouncy Castle</a> – MIT License"
 msgstr ""
 
 #: apps

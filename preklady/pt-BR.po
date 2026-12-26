@@ -138,8 +138,8 @@ msgid "NAS and cloud"
 msgstr "NAS e nuvem"
 
 #: index
-msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive."
-msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive, pCloud."
+msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive, pCloud."
 
 #: index
 msgid "The index stays on your phone."
@@ -233,9 +233,9 @@ msgstr "Seu servidor de casa no bolso."
 
 #: index
 msgid ""
-"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox or OneDrive, or pCloud, Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
+"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox, OneDrive or pCloud, or Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
 msgstr ""
-"Adicione seu NAS ou servidor via Samba, WebDAV, SFTP ou Nextcloud, conecte o Dropbox ou o OneDrive, ou pCloud, Koofr e outras nuvens via WebDAV. Pesquise pelo nome do arquivo ou ative a pesquisa no conteúdo – o texto é baixado uma vez durante a indexação (por padrão só no Wi-Fi). Em casa o app usa o Samba, que é rápido; fora de casa, WebDAV automaticamente."
+"Adicione seu NAS ou servidor via Samba, WebDAV, SFTP ou Nextcloud, conecte o Dropbox, o OneDrive ou o pCloud, ou Koofr e outras nuvens via WebDAV. Pesquise pelo nome do arquivo ou ative a pesquisa no conteúdo – o texto é baixado uma vez durante a indexação (por padrão só no Wi-Fi). Em casa o app usa o Samba, que é rápido; fora de casa, WebDAV automaticamente."
 
 #: index
 msgid "Your files stay yours."
@@ -304,9 +304,9 @@ msgstr "Filtro de resultados por tipo de arquivo"
 
 #: index
 msgid ""
-"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, more clouds over WebDAV, including search inside files"
+"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, pCloud, more clouds over WebDAV, including search inside files"
 msgstr ""
-"Armazenamento em rede e nuvem – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, outras nuvens via WebDAV, incluindo pesquisa dentro dos arquivos"
+"Armazenamento em rede e nuvem – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, pCloud, outras nuvens via WebDAV, incluindo pesquisa dentro dos arquivos"
 
 #: index
 msgid "Reading text from photos and scans (OCR)"
@@ -327,8 +327,8 @@ msgid "Privacy Policy"
 msgstr "Política de privacidade"
 
 #: privacy terms
-msgid "Last updated: 24 December 2026"
-msgstr "Última atualização: 24 de dezembro de 2026"
+msgid "Last updated: 26 December 2026"
+msgstr "Última atualização: 26 de dezembro de 2026"
 
 #: privacy
 msgid ""
@@ -380,27 +380,27 @@ msgstr "Armazenamento em nuvem (opcional)"
 
 #: privacy
 msgid ""
-"You can connect your own Dropbox or OneDrive account. You sign in on the provider's own page in your web browser; the app never sees your password."
+"You can connect your own Dropbox, OneDrive or pCloud account. You sign in on the provider's own page in your web browser; the app never sees your password."
 msgstr ""
-"Você pode conectar sua própria conta do Dropbox ou OneDrive. O login é feito na página do provedor, no seu navegador; o app nunca vê sua senha."
+"Você pode conectar sua própria conta do Dropbox, OneDrive ou pCloud. O login é feito na página do provedor, no seu navegador; o app nunca vê sua senha."
 
 #: privacy
 msgid ""
-"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox or Microsoft account settings."
+"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox, Microsoft or pCloud account settings."
 msgstr ""
-"O app pede apenas acesso de leitura. Após o login, o provedor entrega ao app uma chave de acesso (token), guardada apenas no seu dispositivo e criptografada com o Android Keystore. Remover o armazenamento no app a apaga; você também pode revogar o acesso a qualquer momento nas configurações da sua conta Dropbox ou Microsoft."
+"O app pede apenas acesso de leitura. Após o login, o provedor entrega ao app uma chave de acesso (token), guardada apenas no seu dispositivo e criptografada com o Android Keystore. Remover o armazenamento no app a apaga; você também pode revogar o acesso a qualquer momento nas configurações da sua conta Dropbox, Microsoft ou pCloud."
 
 #: privacy
 msgid ""
-"The app communicates directly with Dropbox or Microsoft (Microsoft Graph), not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
+"The app communicates directly with Dropbox, Microsoft (Microsoft Graph) or pCloud, not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
 msgstr ""
-"O app se comunica diretamente com o Dropbox ou a Microsoft (Microsoft Graph), sem passar por nenhum servidor do desenvolvedor. Ele lê a lista de arquivos (nomes, tamanhos, datas) para pesquisar pelo nome e baixa um arquivo quando você o abre, ou durante a indexação se você ativar “Pesquisar dentro dos arquivos”."
+"O app se comunica diretamente com o Dropbox, a Microsoft (Microsoft Graph) ou o pCloud, sem passar por nenhum servidor do desenvolvedor. Ele lê a lista de arquivos (nomes, tamanhos, datas) para pesquisar pelo nome e baixa um arquivo quando você o abre, ou durante a indexação se você ativar “Pesquisar dentro dos arquivos”."
 
 #: privacy
 msgid ""
-"Other clouds (for example pCloud, Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
+"Other clouds (for example Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
 msgstr ""
-"Outras nuvens (por exemplo pCloud, Yandex Disk ou Koofr) são conectadas via WebDAV e tratadas como o armazenamento em rede acima."
+"Outras nuvens (por exemplo Yandex Disk ou Koofr) são conectadas via WebDAV e tratadas como o armazenamento em rede acima."
 
 #: privacy
 msgid ""
@@ -452,9 +452,9 @@ msgstr "O app"
 
 #: terms
 msgid ""
-"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, WebDAV clouds). It only reads your files and never changes or deletes them."
+"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, pCloud, WebDAV clouds). It only reads your files and never changes or deletes them."
 msgstr ""
-"O app pesquisa arquivos no seu dispositivo e nos armazenamentos que você mesmo conecta (NAS, servidor, Dropbox, OneDrive, nuvens WebDAV). Ele apenas lê seus arquivos e nunca os altera nem apaga."
+"O app pesquisa arquivos no seu dispositivo e nos armazenamentos que você mesmo conecta (NAS, servidor, Dropbox, OneDrive, pCloud, nuvens WebDAV). Ele apenas lê seus arquivos e nunca os altera nem apaga."
 
 #: terms
 msgid ""
@@ -474,9 +474,9 @@ msgstr ""
 
 #: terms
 msgid ""
-"Use of Dropbox, OneDrive and other services is also governed by their own terms."
+"Use of Dropbox, OneDrive, pCloud and other services is also governed by their own terms."
 msgstr ""
-"O uso do Dropbox, do OneDrive e de outros serviços também é regido pelos termos deles."
+"O uso do Dropbox, do OneDrive, do pCloud e de outros serviços também é regido pelos termos deles."
 
 #: terms
 msgid "No warranty"

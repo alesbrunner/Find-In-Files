@@ -139,8 +139,8 @@ msgid "NAS and cloud"
 msgstr "NAS și cloud"
 
 #: index
-msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive."
-msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive, pCloud."
+msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive, pCloud."
 
 #: index
 msgid "The index stays on your phone."
@@ -234,9 +234,9 @@ msgstr "Serverul de acasă în buzunar."
 
 #: index
 msgid ""
-"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox or OneDrive, or pCloud, Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
+"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox, OneDrive or pCloud, or Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
 msgstr ""
-"Adaugă NAS-ul sau serverul prin Samba, WebDAV, SFTP sau Nextcloud, conectează Dropbox sau OneDrive, ori pCloud, Koofr și alte clouduri prin WebDAV. Caută după numele fișierului sau activează căutarea în fișiere – textul se descarcă o singură dată la indexare (implicit doar prin Wi-Fi). Acasă aplicația folosește Samba, care e rapid, iar în afara casei automat WebDAV."
+"Adaugă NAS-ul sau serverul prin Samba, WebDAV, SFTP sau Nextcloud, conectează Dropbox, OneDrive sau pCloud, ori Koofr și alte clouduri prin WebDAV. Caută după numele fișierului sau activează căutarea în fișiere – textul se descarcă o singură dată la indexare (implicit doar prin Wi-Fi). Acasă aplicația folosește Samba, care e rapid, iar în afara casei automat WebDAV."
 
 #: index
 msgid "Your files stay yours."
@@ -305,9 +305,9 @@ msgstr "Filtrarea rezultatelor după tipul fișierului"
 
 #: index
 msgid ""
-"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, more clouds over WebDAV, including search inside files"
+"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, pCloud, more clouds over WebDAV, including search inside files"
 msgstr ""
-"Stocare în rețea și cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, alte cloud-uri prin WebDAV, inclusiv căutare în fișiere"
+"Stocare în rețea și cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, pCloud, alte cloud-uri prin WebDAV, inclusiv căutare în fișiere"
 
 #: index
 msgid "Reading text from photos and scans (OCR)"
@@ -328,8 +328,8 @@ msgid "Privacy Policy"
 msgstr "Politica de confidențialitate"
 
 #: privacy terms
-msgid "Last updated: 24 December 2026"
-msgstr "Ultima actualizare: 24 decembrie 2026"
+msgid "Last updated: 26 December 2026"
+msgstr "Ultima actualizare: 26 decembrie 2026"
 
 #: privacy
 msgid ""
@@ -381,27 +381,27 @@ msgstr "Stocare în cloud (opțional)"
 
 #: privacy
 msgid ""
-"You can connect your own Dropbox or OneDrive account. You sign in on the provider's own page in your web browser; the app never sees your password."
+"You can connect your own Dropbox, OneDrive or pCloud account. You sign in on the provider's own page in your web browser; the app never sees your password."
 msgstr ""
-"Îți poți conecta propriul cont Dropbox sau OneDrive. Te autentifici pe pagina furnizorului, în browser; aplicația nu îți vede niciodată parola."
+"Îți poți conecta propriul cont Dropbox, OneDrive sau pCloud. Te autentifici pe pagina furnizorului, în browser; aplicația nu îți vede niciodată parola."
 
 #: privacy
 msgid ""
-"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox or Microsoft account settings."
+"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox, Microsoft or pCloud account settings."
 msgstr ""
-"Aplicația cere doar acces de citire. După autentificare, furnizorul îi dă o cheie de acces (token), păstrată doar pe dispozitivul tău și criptată cu Android Keystore. Eliminarea stocării din aplicație o șterge; poți și revoca oricând accesul din setările contului Dropbox sau Microsoft."
+"Aplicația cere doar acces de citire. După autentificare, furnizorul îi dă o cheie de acces (token), păstrată doar pe dispozitivul tău și criptată cu Android Keystore. Eliminarea stocării din aplicație o șterge; poți și revoca oricând accesul din setările contului Dropbox, Microsoft sau pCloud."
 
 #: privacy
 msgid ""
-"The app communicates directly with Dropbox or Microsoft (Microsoft Graph), not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
+"The app communicates directly with Dropbox, Microsoft (Microsoft Graph) or pCloud, not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
 msgstr ""
-"Aplicația comunică direct cu Dropbox sau Microsoft (Microsoft Graph), nu prin vreun server al dezvoltatorului. Citește lista de fișiere (nume, mărimi, date) pentru căutarea după nume și descarcă un fișier când îl deschizi sau la indexare, dacă activezi „Caută în conținutul fișierelor”."
+"Aplicația comunică direct cu Dropbox, Microsoft (Microsoft Graph) sau pCloud, nu prin vreun server al dezvoltatorului. Citește lista de fișiere (nume, mărimi, date) pentru căutarea după nume și descarcă un fișier când îl deschizi sau la indexare, dacă activezi „Caută în conținutul fișierelor”."
 
 #: privacy
 msgid ""
-"Other clouds (for example pCloud, Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
+"Other clouds (for example Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
 msgstr ""
-"Alte clouduri (de exemplu pCloud, Yandex Disk sau Koofr) se conectează prin WebDAV și sunt tratate ca stocarea în rețea de mai sus."
+"Alte clouduri (de exemplu Yandex Disk sau Koofr) se conectează prin WebDAV și sunt tratate ca stocarea în rețea de mai sus."
 
 #: privacy
 msgid ""
@@ -453,9 +453,9 @@ msgstr "Aplicația"
 
 #: terms
 msgid ""
-"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, WebDAV clouds). It only reads your files and never changes or deletes them."
+"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, pCloud, WebDAV clouds). It only reads your files and never changes or deletes them."
 msgstr ""
-"Aplicația caută fișiere pe dispozitivul tău și în stocările pe care le conectezi tu (NAS, server, Dropbox, OneDrive, clouduri WebDAV). Doar îți citește fișierele și nu le modifică și nu le șterge niciodată."
+"Aplicația caută fișiere pe dispozitivul tău și în stocările pe care le conectezi tu (NAS, server, Dropbox, OneDrive, pCloud, clouduri WebDAV). Doar îți citește fișierele și nu le modifică și nu le șterge niciodată."
 
 #: terms
 msgid ""
@@ -475,9 +475,9 @@ msgstr ""
 
 #: terms
 msgid ""
-"Use of Dropbox, OneDrive and other services is also governed by their own terms."
+"Use of Dropbox, OneDrive, pCloud and other services is also governed by their own terms."
 msgstr ""
-"Utilizarea Dropbox, OneDrive și a altor servicii este guvernată și de propriii lor termeni."
+"Utilizarea Dropbox, OneDrive, pCloud și a altor servicii este guvernată și de propriii lor termeni."
 
 #: terms
 msgid "No warranty"

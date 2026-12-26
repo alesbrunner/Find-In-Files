@@ -139,8 +139,8 @@ msgid "NAS and cloud"
 msgstr "NAS és felhő"
 
 #: index
-msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive."
-msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive, pCloud."
+msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive, pCloud."
 
 #: index
 msgid "The index stays on your phone."
@@ -234,9 +234,9 @@ msgstr "Az otthoni szerver a zsebében."
 
 #: index
 msgid ""
-"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox or OneDrive, or pCloud, Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
+"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox, OneDrive or pCloud, or Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
 msgstr ""
-"Adja hozzá NAS-át vagy szerverét Sambán, WebDAV-on, SFTP-n vagy Nextcloudon keresztül, csatlakoztassa a Dropboxot vagy a OneDrive-ot, illetve a pCloudot, a Koofrt és más felhőket WebDAV-on át. Keressen fájlnév szerint, vagy kapcsolja be a fájlokon belüli keresést – a szöveg egyszer töltődik le az indexeléskor (alapértelmezés szerint csak Wi-Fi-n). Otthon az alkalmazás a gyors Sambát használja, házon kívül automatikusan a WebDAV-ot."
+"Adja hozzá NAS-át vagy szerverét Sambán, WebDAV-on, SFTP-n vagy Nextcloudon keresztül, csatlakoztassa a Dropboxot, a OneDrive-ot vagy a pCloudot, illetve a Koofrt és más felhőket WebDAV-on át. Keressen fájlnév szerint, vagy kapcsolja be a fájlokon belüli keresést – a szöveg egyszer töltődik le az indexeléskor (alapértelmezés szerint csak Wi-Fi-n). Otthon az alkalmazás a gyors Sambát használja, házon kívül automatikusan a WebDAV-ot."
 
 #: index
 msgid "Your files stay yours."
@@ -305,9 +305,9 @@ msgstr "Eredmények szűrése fájltípus szerint"
 
 #: index
 msgid ""
-"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, more clouds over WebDAV, including search inside files"
+"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, pCloud, more clouds over WebDAV, including search inside files"
 msgstr ""
-"Hálózati tárhely és felhő – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, további felhők WebDAV-on, a fájlokon belüli kereséssel együtt"
+"Hálózati tárhely és felhő – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, pCloud, további felhők WebDAV-on, a fájlokon belüli kereséssel együtt"
 
 #: index
 msgid "Reading text from photos and scans (OCR)"
@@ -328,8 +328,8 @@ msgid "Privacy Policy"
 msgstr "Adatvédelmi irányelvek"
 
 #: privacy terms
-msgid "Last updated: 24 December 2026"
-msgstr "Utolsó frissítés: 2026. december 24."
+msgid "Last updated: 26 December 2026"
+msgstr "Utolsó frissítés: 2026. december 26."
 
 #: privacy
 msgid ""
@@ -381,27 +381,27 @@ msgstr "Felhőtárhely (opcionális)"
 
 #: privacy
 msgid ""
-"You can connect your own Dropbox or OneDrive account. You sign in on the provider's own page in your web browser; the app never sees your password."
+"You can connect your own Dropbox, OneDrive or pCloud account. You sign in on the provider's own page in your web browser; the app never sees your password."
 msgstr ""
-"Csatlakoztathatja saját Dropbox- vagy OneDrive-fiókját. A szolgáltató saját oldalán jelentkezik be a böngészőben; az alkalmazás soha nem látja a jelszavát."
+"Csatlakoztathatja saját Dropbox-, OneDrive- vagy pCloud-fiókját. A szolgáltató saját oldalán jelentkezik be a böngészőben; az alkalmazás soha nem látja a jelszavát."
 
 #: privacy
 msgid ""
-"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox or Microsoft account settings."
+"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox, Microsoft or pCloud account settings."
 msgstr ""
-"Az alkalmazás csak olvasási hozzáférést kér. Bejelentkezés után a szolgáltató hozzáférési kulcsot (tokent) ad az alkalmazásnak, amely csak az eszközén tárolódik, az Android Keystore-ral titkosítva. A tárhely eltávolításakor az alkalmazásban törlődik; a hozzáférést bármikor vissza is vonhatja Dropbox- vagy Microsoft-fiókja beállításaiban."
+"Az alkalmazás csak olvasási hozzáférést kér. Bejelentkezés után a szolgáltató hozzáférési kulcsot (tokent) ad az alkalmazásnak, amely csak az eszközén tárolódik, az Android Keystore-ral titkosítva. A tárhely eltávolításakor az alkalmazásban törlődik; a hozzáférést bármikor vissza is vonhatja Dropbox-, Microsoft- vagy pCloud-fiókja beállításaiban."
 
 #: privacy
 msgid ""
-"The app communicates directly with Dropbox or Microsoft (Microsoft Graph), not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
+"The app communicates directly with Dropbox, Microsoft (Microsoft Graph) or pCloud, not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
 msgstr ""
-"Az alkalmazás közvetlenül a Dropboxszal vagy a Microsofttal (Microsoft Graph) kommunikál, nem a fejlesztő valamely szerverén keresztül. A név szerinti kereséshez beolvassa a fájllistát (nevek, méretek, dátumok), és letölt egy fájlt, ha megnyitja, vagy az indexeléskor, ha bekapcsolja a „Keresés a fájlokon belül” opciót."
+"Az alkalmazás közvetlenül a Dropboxszal, a Microsofttal (Microsoft Graph) vagy a pClouddal kommunikál, nem a fejlesztő valamely szerverén keresztül. A név szerinti kereséshez beolvassa a fájllistát (nevek, méretek, dátumok), és letölt egy fájlt, ha megnyitja, vagy az indexeléskor, ha bekapcsolja a „Keresés a fájlokon belül” opciót."
 
 #: privacy
 msgid ""
-"Other clouds (for example pCloud, Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
+"Other clouds (for example Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
 msgstr ""
-"Más felhők (például pCloud, Yandex Disk vagy Koofr) WebDAV-on csatlakoznak, és a fenti hálózati tárhelyhez hasonlóan kezelendők."
+"Más felhők (például Yandex Disk vagy Koofr) WebDAV-on csatlakoznak, és a fenti hálózati tárhelyhez hasonlóan kezelendők."
 
 #: privacy
 msgid ""
@@ -453,9 +453,9 @@ msgstr "Az alkalmazás"
 
 #: terms
 msgid ""
-"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, WebDAV clouds). It only reads your files and never changes or deletes them."
+"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, pCloud, WebDAV clouds). It only reads your files and never changes or deletes them."
 msgstr ""
-"Az alkalmazás az eszközén és az Ön által csatlakoztatott tárhelyeken keres fájlokat (NAS, szerver, Dropbox, OneDrive, WebDAV-felhők). A fájljait csak olvassa, soha nem módosítja és nem törli őket."
+"Az alkalmazás az eszközén és az Ön által csatlakoztatott tárhelyeken keres fájlokat (NAS, szerver, Dropbox, OneDrive, pCloud, WebDAV-felhők). A fájljait csak olvassa, soha nem módosítja és nem törli őket."
 
 #: terms
 msgid ""
@@ -475,9 +475,9 @@ msgstr ""
 
 #: terms
 msgid ""
-"Use of Dropbox, OneDrive and other services is also governed by their own terms."
+"Use of Dropbox, OneDrive, pCloud and other services is also governed by their own terms."
 msgstr ""
-"A Dropbox, a OneDrive és más szolgáltatások használatára saját feltételeik is vonatkoznak."
+"A Dropbox, a OneDrive, a pCloud és más szolgáltatások használatára saját feltételeik is vonatkoznak."
 
 #: terms
 msgid "No warranty"

@@ -139,8 +139,8 @@ msgid "NAS and cloud"
 msgstr "NAS ve bulut"
 
 #: index
-msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive."
-msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive, pCloud."
+msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive, pCloud."
 
 #: index
 msgid "The index stays on your phone."
@@ -234,9 +234,9 @@ msgstr "Ev sunucunuz cebinizde."
 
 #: index
 msgid ""
-"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox or OneDrive, or pCloud, Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
+"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox, OneDrive or pCloud, or Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
 msgstr ""
-"NAS’ınızı veya sunucunuzu Samba, WebDAV, SFTP ya da Nextcloud üzerinden ekleyin, Dropbox veya OneDrive’ı ya da pCloud, Koofr ve diğer bulutları WebDAV üzerinden bağlayın. Dosya adına göre arayın veya dosyaların içinde aramayı açın – metin dizin oluşturma sırasında bir kez indirilir (varsayılan olarak yalnızca Wi-Fi ile). Evde uygulama hızlı Samba’yı, dışarıda otomatik olarak WebDAV’ı kullanır."
+"NAS’ınızı veya sunucunuzu Samba, WebDAV, SFTP ya da Nextcloud üzerinden ekleyin, Dropbox, OneDrive veya pCloud’ı ya da Koofr ve diğer bulutları WebDAV üzerinden bağlayın. Dosya adına göre arayın veya dosyaların içinde aramayı açın – metin dizin oluşturma sırasında bir kez indirilir (varsayılan olarak yalnızca Wi-Fi ile). Evde uygulama hızlı Samba’yı, dışarıda otomatik olarak WebDAV’ı kullanır."
 
 #: index
 msgid "Your files stay yours."
@@ -305,9 +305,9 @@ msgstr "Sonuçları dosya türüne göre filtreleme"
 
 #: index
 msgid ""
-"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, more clouds over WebDAV, including search inside files"
+"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, pCloud, more clouds over WebDAV, including search inside files"
 msgstr ""
-"Ağ depolama ve bulut – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, WebDAV ile diğer bulutlar, dosyaların içinde arama dahil"
+"Ağ depolama ve bulut – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, pCloud, WebDAV ile diğer bulutlar, dosyaların içinde arama dahil"
 
 #: index
 msgid "Reading text from photos and scans (OCR)"
@@ -328,8 +328,8 @@ msgid "Privacy Policy"
 msgstr "Gizlilik politikası"
 
 #: privacy terms
-msgid "Last updated: 24 December 2026"
-msgstr "Son güncelleme: 24 Aralık 2026"
+msgid "Last updated: 26 December 2026"
+msgstr "Son güncelleme: 26 Aralık 2026"
 
 #: privacy
 msgid ""
@@ -381,27 +381,27 @@ msgstr "Bulut depolama (isteğe bağlı)"
 
 #: privacy
 msgid ""
-"You can connect your own Dropbox or OneDrive account. You sign in on the provider's own page in your web browser; the app never sees your password."
+"You can connect your own Dropbox, OneDrive or pCloud account. You sign in on the provider's own page in your web browser; the app never sees your password."
 msgstr ""
-"Kendi Dropbox veya OneDrive hesabınızı bağlayabilirsiniz. Oturumu tarayıcınızda sağlayıcının kendi sayfasında açarsınız; uygulama parolanızı asla görmez."
+"Kendi Dropbox, OneDrive veya pCloud hesabınızı bağlayabilirsiniz. Oturumu tarayıcınızda sağlayıcının kendi sayfasında açarsınız; uygulama parolanızı asla görmez."
 
 #: privacy
 msgid ""
-"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox or Microsoft account settings."
+"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox, Microsoft or pCloud account settings."
 msgstr ""
-"Uygulama yalnızca okuma erişimi ister. Oturum açtıktan sonra sağlayıcı uygulamaya bir erişim anahtarı (token) verir; bu anahtar yalnızca cihazınızda, Android Keystore ile şifrelenmiş olarak saklanır. Depolama uygulamadan kaldırıldığında silinir; erişimi istediğiniz zaman Dropbox veya Microsoft hesap ayarlarınızdan da iptal edebilirsiniz."
+"Uygulama yalnızca okuma erişimi ister. Oturum açtıktan sonra sağlayıcı uygulamaya bir erişim anahtarı (token) verir; bu anahtar yalnızca cihazınızda, Android Keystore ile şifrelenmiş olarak saklanır. Depolama uygulamadan kaldırıldığında silinir; erişimi istediğiniz zaman Dropbox, Microsoft veya pCloud hesap ayarlarınızdan da iptal edebilirsiniz."
 
 #: privacy
 msgid ""
-"The app communicates directly with Dropbox or Microsoft (Microsoft Graph), not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
+"The app communicates directly with Dropbox, Microsoft (Microsoft Graph) or pCloud, not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
 msgstr ""
-"Uygulama, geliştiricinin herhangi bir sunucusu üzerinden değil, doğrudan Dropbox veya Microsoft (Microsoft Graph) ile iletişim kurar. Ada göre arama için dosya listesini (adlar, boyutlar, tarihler) okur ve bir dosyayı siz açtığınızda ya da “Dosyaların içinde ara”yı açtıysanız dizin oluşturma sırasında indirir."
+"Uygulama, geliştiricinin herhangi bir sunucusu üzerinden değil, doğrudan Dropbox, Microsoft (Microsoft Graph) veya pCloud ile iletişim kurar. Ada göre arama için dosya listesini (adlar, boyutlar, tarihler) okur ve bir dosyayı siz açtığınızda ya da “Dosyaların içinde ara”yı açtıysanız dizin oluşturma sırasında indirir."
 
 #: privacy
 msgid ""
-"Other clouds (for example pCloud, Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
+"Other clouds (for example Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
 msgstr ""
-"Diğer bulutlar (örneğin pCloud, Yandex Disk veya Koofr) WebDAV üzerinden bağlanır ve yukarıdaki ağ depolama gibi işlenir."
+"Diğer bulutlar (örneğin Yandex Disk veya Koofr) WebDAV üzerinden bağlanır ve yukarıdaki ağ depolama gibi işlenir."
 
 #: privacy
 msgid ""
@@ -453,9 +453,9 @@ msgstr "Uygulama"
 
 #: terms
 msgid ""
-"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, WebDAV clouds). It only reads your files and never changes or deletes them."
+"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, pCloud, WebDAV clouds). It only reads your files and never changes or deletes them."
 msgstr ""
-"Uygulama, cihazınızdaki ve sizin bağladığınız depolamalardaki (NAS, sunucu, Dropbox, OneDrive, WebDAV bulutları) dosyalarda arama yapar. Dosyalarınızı yalnızca okur; asla değiştirmez veya silmez."
+"Uygulama, cihazınızdaki ve sizin bağladığınız depolamalardaki (NAS, sunucu, Dropbox, OneDrive, pCloud, WebDAV bulutları) dosyalarda arama yapar. Dosyalarınızı yalnızca okur; asla değiştirmez veya silmez."
 
 #: terms
 msgid ""
@@ -475,9 +475,9 @@ msgstr ""
 
 #: terms
 msgid ""
-"Use of Dropbox, OneDrive and other services is also governed by their own terms."
+"Use of Dropbox, OneDrive, pCloud and other services is also governed by their own terms."
 msgstr ""
-"Dropbox, OneDrive ve diğer hizmetlerin kullanımı ayrıca kendi koşullarına tabidir."
+"Dropbox, OneDrive, pCloud ve diğer hizmetlerin kullanımı ayrıca kendi koşullarına tabidir."
 
 #: terms
 msgid "No warranty"

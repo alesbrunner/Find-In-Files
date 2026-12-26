@@ -138,8 +138,8 @@ msgid "NAS and cloud"
 msgstr "NAS und Cloud"
 
 #: index
-msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive."
-msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive."
+msgid "Samba, WebDAV, SFTP, Dropbox, OneDrive, pCloud."
+msgstr "Samba, WebDAV, SFTP, Dropbox, OneDrive, pCloud."
 
 #: index
 msgid "The index stays on your phone."
@@ -233,9 +233,9 @@ msgstr "Dein Heimserver in der Tasche."
 
 #: index
 msgid ""
-"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox or OneDrive, or pCloud, Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
+"Add your NAS or server over Samba, WebDAV, SFTP or Nextcloud, connect Dropbox, OneDrive or pCloud, or Koofr and other clouds over WebDAV. Search by file name, or turn on search inside files – the text is downloaded once during indexing (over Wi-Fi only by default). At home the app uses fast Samba, away from home WebDAV automatically."
 msgstr ""
-"Füge dein NAS oder deinen Server über Samba, WebDAV, SFTP oder Nextcloud hinzu, verbinde Dropbox oder OneDrive oder pCloud, Koofr und andere Clouds über WebDAV. Suche nach Dateinamen oder schalte die Suche in Dateien ein – der Text wird einmal beim Indexieren heruntergeladen (standardmäßig nur über WLAN). Zu Hause nutzt die App schnelles Samba, unterwegs automatisch WebDAV."
+"Füge dein NAS oder deinen Server über Samba, WebDAV, SFTP oder Nextcloud hinzu, verbinde Dropbox, OneDrive oder pCloud oder Koofr und andere Clouds über WebDAV. Suche nach Dateinamen oder schalte die Suche in Dateien ein – der Text wird einmal beim Indexieren heruntergeladen (standardmäßig nur über WLAN). Zu Hause nutzt die App schnelles Samba, unterwegs automatisch WebDAV."
 
 #: index
 msgid "Your files stay yours."
@@ -304,9 +304,9 @@ msgstr "Ergebnisse nach Dateityp filtern"
 
 #: index
 msgid ""
-"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, more clouds over WebDAV, including search inside files"
+"Network storage and cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, pCloud, more clouds over WebDAV, including search inside files"
 msgstr ""
-"Netzwerkspeicher und Cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, weitere Clouds über WebDAV, inklusive Suche in Dateien"
+"Netzwerkspeicher und Cloud – NAS (Samba, WebDAV, SFTP), Dropbox, OneDrive, pCloud, weitere Clouds über WebDAV, inklusive Suche in Dateien"
 
 #: index
 msgid "Reading text from photos and scans (OCR)"
@@ -327,8 +327,8 @@ msgid "Privacy Policy"
 msgstr "Datenschutzerklärung"
 
 #: privacy terms
-msgid "Last updated: 24 December 2026"
-msgstr "Zuletzt aktualisiert: 24. Dezember 2026"
+msgid "Last updated: 26 December 2026"
+msgstr "Zuletzt aktualisiert: 26. Dezember 2026"
 
 #: privacy
 msgid ""
@@ -380,27 +380,27 @@ msgstr "Cloud-Speicher (optional)"
 
 #: privacy
 msgid ""
-"You can connect your own Dropbox or OneDrive account. You sign in on the provider's own page in your web browser; the app never sees your password."
+"You can connect your own Dropbox, OneDrive or pCloud account. You sign in on the provider's own page in your web browser; the app never sees your password."
 msgstr ""
-"Du kannst dein eigenes Dropbox- oder OneDrive-Konto verbinden. Du meldest dich auf der Seite des Anbieters in deinem Browser an; die App sieht dein Passwort nie."
+"Du kannst dein eigenes Dropbox-, OneDrive- oder pCloud-Konto verbinden. Du meldest dich auf der Seite des Anbieters in deinem Browser an; die App sieht dein Passwort nie."
 
 #: privacy
 msgid ""
-"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox or Microsoft account settings."
+"The app asks only for read access. After you sign in, the provider gives the app an access key (token), which is stored only on your device, encrypted using the Android Keystore. Removing the storage in the app deletes it; you can also revoke access at any time in your Dropbox, Microsoft or pCloud account settings."
 msgstr ""
-"Die App fordert nur Lesezugriff an. Nach der Anmeldung gibt der Anbieter der App einen Zugriffsschlüssel (Token), der nur auf deinem Gerät gespeichert und mit dem Android Keystore verschlüsselt wird. Beim Entfernen des Speichers in der App wird er gelöscht; du kannst den Zugriff auch jederzeit in deinen Dropbox- oder Microsoft-Kontoeinstellungen widerrufen."
+"Die App fordert nur Lesezugriff an. Nach der Anmeldung gibt der Anbieter der App einen Zugriffsschlüssel (Token), der nur auf deinem Gerät gespeichert und mit dem Android Keystore verschlüsselt wird. Beim Entfernen des Speichers in der App wird er gelöscht; du kannst den Zugriff auch jederzeit in deinen Dropbox-, Microsoft- oder pCloud-Kontoeinstellungen widerrufen."
 
 #: privacy
 msgid ""
-"The app communicates directly with Dropbox or Microsoft (Microsoft Graph), not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
+"The app communicates directly with Dropbox, Microsoft (Microsoft Graph) or pCloud, not through any developer server. It reads the list of files (names, sizes, dates) to search by name and downloads a file when you open it, or during indexing if you turn on “Search inside files”."
 msgstr ""
-"Die App kommuniziert direkt mit Dropbox oder Microsoft (Microsoft Graph), nicht über einen Server des Entwicklers. Sie liest die Dateiliste (Namen, Größen, Daten) für die Suche nach Namen und lädt eine Datei herunter, wenn du sie öffnest, oder beim Indexieren, wenn du „Suche in Dateien“ einschaltest."
+"Die App kommuniziert direkt mit Dropbox, Microsoft (Microsoft Graph) oder pCloud, nicht über einen Server des Entwicklers. Sie liest die Dateiliste (Namen, Größen, Daten) für die Suche nach Namen und lädt eine Datei herunter, wenn du sie öffnest, oder beim Indexieren, wenn du „Suche in Dateien“ einschaltest."
 
 #: privacy
 msgid ""
-"Other clouds (for example pCloud, Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
+"Other clouds (for example Yandex Disk or Koofr) are connected over WebDAV and are handled like network storage above."
 msgstr ""
-"Andere Clouds (zum Beispiel pCloud, Yandex Disk oder Koofr) werden über WebDAV verbunden und wie oben beschriebene Netzwerkspeicher behandelt."
+"Andere Clouds (zum Beispiel Yandex Disk oder Koofr) werden über WebDAV verbunden und wie oben beschriebene Netzwerkspeicher behandelt."
 
 #: privacy
 msgid ""
@@ -452,9 +452,9 @@ msgstr "Die App"
 
 #: terms
 msgid ""
-"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, WebDAV clouds). It only reads your files and never changes or deletes them."
+"The app searches files on your device and in storage you connect yourself (NAS, server, Dropbox, OneDrive, pCloud, WebDAV clouds). It only reads your files and never changes or deletes them."
 msgstr ""
-"Die App durchsucht Dateien auf deinem Gerät und in Speichern, die du selbst verbindest (NAS, Server, Dropbox, OneDrive, WebDAV-Clouds). Sie liest deine Dateien nur und ändert oder löscht sie nie."
+"Die App durchsucht Dateien auf deinem Gerät und in Speichern, die du selbst verbindest (NAS, Server, Dropbox, OneDrive, pCloud, WebDAV-Clouds). Sie liest deine Dateien nur und ändert oder löscht sie nie."
 
 #: terms
 msgid ""
@@ -474,9 +474,9 @@ msgstr ""
 
 #: terms
 msgid ""
-"Use of Dropbox, OneDrive and other services is also governed by their own terms."
+"Use of Dropbox, OneDrive, pCloud and other services is also governed by their own terms."
 msgstr ""
-"Für die Nutzung von Dropbox, OneDrive und anderen Diensten gelten auch deren eigene Bedingungen."
+"Für die Nutzung von Dropbox, OneDrive, pCloud und anderen Diensten gelten auch deren eigene Bedingungen."
 
 #: terms
 msgid "No warranty"

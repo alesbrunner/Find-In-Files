@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<title>Find In Files – pCloud</title>
+<style>
+html,body{margin:0;height:100%;background:#131117;color:#ECE9F0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;box-sizing:border-box;text-align:center}
+img{width:72px;height:72px;border-radius:18px}
+p{margin:0;color:#A7A0B0;max-width:420px}
+a{display:inline-block;padding:14px 24px;border-radius:12px;background:#CE93D8;color:#1a0f1e;font-weight:700;text-decoration:none;font-size:17px}
+</style></head>
+<body><main>
+<img src="../img/icon.png" alt="">
+<p id="msg">Returning to Find In Files… / Návrat do Find In Files…</p>
+<a id="back" href="#">Open Find In Files / Otevřít Find In Files</a>
+</main>
+<script>
+/* Přestupní stránka pro přihlášení k pCloudu: pCloud povoluje jen https adresy, tahle stránka výsledek
+   (token je za # a na server se nikdy neposílá) hned předá aplikaci Find In Files. Nic se tu neukládá. */
+(function () {
+  var parts = [location.search.replace(/^\?/, ''), location.hash.replace(/^#/, '')].filter(Boolean).join('&');
+  var app = 'com.findinfiles.app://oauth/pcloud?' + parts;
+  var intent = 'intent://oauth/pcloud?' + parts + '#Intent;scheme=com.findinfiles.app;package=com.findinfiles.app;end';
+  var url = /Android/i.test(navigator.userAgent) ? intent : app;
+  document.getElementById('back').href = url;
+  try { history.replaceState(null, '', location.pathname); } catch (e) {}
+  location.replace(url);
+})();
+</script>
+</body></html>
